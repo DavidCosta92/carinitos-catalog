@@ -21,13 +21,14 @@
             <div class="category-list">
                 <button class="category @(SelectedCategory is null ? "active" : "")" aria-pressed="@(SelectedCategory is null)"
                         @onclick="() => SelectCategory(null)">
-                    <span>Todos</span><span class="count">@(catalog?.Products.Count ?? 0)</span>
+                    <span>Todos</span><span class="count">@CountIn(null)</span>
                 </button>
                 @foreach (var category in catalog?.Categories ?? [])
                 {
-                    <button class="category @(SelectedCategory == category.Id ? "active" : "")" aria-pressed="@(SelectedCategory == category.Id)"
-                            @onclick="() => SelectCategory(category.Id)">
-                        <span>@category.Name</span><span class="count">@category.Count</span>
+                    var count = CountIn(category.Id);
+                    <button class="category @(SelectedCategory == category.Id ? "active" : "") @(count == 0 ? "empty" : "")"
+                            aria-pressed="@(SelectedCategory == category.Id)" @onclick="() => SelectCategory(category.Id)">
+                        <span>@category.Name</span><span class="count">@count</span>
                     </button>
                 }
             </div>
@@ -44,12 +45,76 @@
             }
             else
             {
+                var visible = Matching().ToList();
+                var brandOptions = Options(catalog.Brands, Matching(brand: false), (p, b) => p.Brand == b, selectedBrand);
+                var sizeOptions = Options(catalog.Sizes, Matching(size: false), (p, s) => p.Sizes.Contains(s), selectedSize);
+
+                <div class="finder" role="search">
+                    <label class="search-box">
+                        <Icon Name="search" />
+                        <input type="search" placeholder="Buscá por nombre, marca o talle" aria-label="Buscar productos"
+                               autocomplete="off" enterkeyhint="search"
+                               @bind="searchText" @bind:event="oninput" @bind:after="FiltersChanged" />
+                        @if (searchText.Length > 0)
+                        {
+                            <button class="clear-search" aria-label="Borrar la búsqueda" @onclick="ClearSearch">×</button>
+                        }
+                    </label>
+                    @if (brandOptions.Count > 0 || sizeOptions.Count > 0 || HasFilters)
+                    {
+                        <div class="filters">
+                            @if (brandOptions.Count > 0)
+                            {
+                                <select class="filter @(selectedBrand is null ? "" : "active")" aria-label="Marca"
+                                        @bind="BrandValue" @bind:after="FiltersChanged">
+                                    <option value="">Marca</option>
+                                    @foreach (var (brand, count) in brandOptions)
+                                    {
+                                        <option value="@brand">@brand (@count)</option>
+                                    }
+                                </select>
+                            }
+                            @if (sizeOptions.Count > 0)
+                            {
+                                <select class="filter @(selectedSize is null ? "" : "active")" aria-label="Talle"
+                                        @bind="SizeValue" @bind:after="FiltersChanged">
+                                    <option value="">Talle</option>
+                                    @foreach (var (size, count) in sizeOptions)
+                                    {
+                                        <option value="@size">Talle @size (@count)</option>
+                                    }
+                                </select>
+                            }
+                            @if (HasFilters)
+                            {
+                                <button class="clear-filters" @onclick="ClearFilters">Limpiar filtros</button>
+                            }
+                        </div>
+                    }
+                </div>
+
                 <div class="list-header">
                     <h1>@(SelectedCategory is null ? "Todos los productos" : CategoryName(SelectedCategory))</h1>
-                    <span>@VisibleProducts.Count() @(VisibleProducts.Count() == 1 ? "producto" : "productos")</span>
+                    <span>@visible.Count @(visible.Count == 1 ? "producto" : "productos")</span>
                 </div>
+                @if (visible.Count == 0 && SelectedCategory is not null && CountIn(null) is > 0 and var elsewhere)
+                {
+                    <div class="empty-results">
+                        <p>En @CategoryName(SelectedCategory) no hay resultados.</p>
+                        <p class="hint">Pero @(elsewhere == 1 ? "encontramos 1 producto" : $"encontramos {elsewhere} productos") en otras categorías.</p>
+                        <button class="clear-filters" @onclick="() => SelectCategory(null)">Ver @(elsewhere == 1 ? "el resultado" : $"los {elsewhere} resultados")</button>
+                    </div>
+                }
+                else if (visible.Count == 0)
+                {
+                    <div class="empty-results">
+                        <p>No encontramos productos con esa búsqueda.</p>
+                        <p class="hint">Probá con otra palabra o escribinos por WhatsApp y te ayudamos.</p>
+                        <button class="clear-filters" @onclick="ClearFilters">Ver todos los productos</button>
+                    </div>
+                }
                 <div class="product-grid">
-                    @foreach (var product in VisibleProducts)
+                    @foreach (var product in visible)
                     {
                         <article class="card" tabindex="0" aria-label="Ver detalle de @product.Name"
                                  @onclick="() => OpenDetail(product)" @onkeydown="e => OnCardKeyDown(e, product)">
@@ -121,23 +186,31 @@
     public string? SelectedCategory { get; set; }
 
     private CatalogData? catalog;
+    private ProductSearch? search;
     private bool loadError;
+    private string searchText = "";
+    private string? selectedBrand;
+    private string? selectedSize;
+    private bool scrollToTop;
     private Product? selectedProduct;
     private Variant? selectedVariant;
     private Product? focusedProduct;
     private string? shownCategory;
     private ElementReference detailBackdrop;
 
-    private IEnumerable<Product> VisibleProducts =>
-        catalog is null ? []
-        : SelectedCategory is null ? catalog.Products
-        : catalog.Products.Where(p => p.CategoryId == SelectedCategory);
+    // The select boxes bind to "" for "all"; the state keeps null.
+    private string BrandValue { get => selectedBrand ?? ""; set => selectedBrand = value.Length == 0 ? null : value; }
+    private string SizeValue { get => selectedSize ?? ""; set => selectedSize = value.Length == 0 ? null : value; }
+
+    private bool HasFilters => searchText.Trim().Length > 0 || selectedBrand is not null || selectedSize is not null;
 
     protected override async Task OnInitializedAsync()
     {
         try
         {
             catalog = await Http.GetFromJsonAsync<CatalogData>("data/catalog.json");
+            if (catalog is not null)
+                search = new ProductSearch(catalog);
         }
         catch (Exception ex) when (ex is HttpRequestException or System.Text.Json.JsonException or NotSupportedException)
         {
@@ -149,6 +222,12 @@
     {
         if (catalog is not null && SelectedCategory is not null && catalog.Categories.All(c => c.Id != SelectedCategory))
             SelectedCategory = null;
+
+        // A brand or size that the new category does not have would leave the list empty: drop it.
+        if (selectedBrand is not null && !Matching(brand: false).Any(p => p.Brand == selectedBrand))
+            selectedBrand = null;
+        if (selectedSize is not null && !Matching(size: false).Any(p => p.Sizes.Contains(selectedSize)))
+            selectedSize = null;
     }
 
     protected override async Task OnAfterRenderAsync(bool firstRender)
@@ -158,7 +237,14 @@
         if (catalog is not null && categoryKey != shownCategory)
         {
             shownCategory = categoryKey;
+            scrollToTop = false;
             await JS.InvokeVoidAsync("catalog.showSelectedCategory");
+        }
+        else if (scrollToTop)
+        {
+            // The search or a filter changed: the results start at the top.
+            scrollToTop = false;
+            await JS.InvokeVoidAsync("catalog.scrollListToTop");
         }
 
         // Focus the detail when it opens so Escape closes it.
@@ -173,6 +259,53 @@
         }
     }
 
+    /// <summary>
+    /// The products that pass the category, the text search and the brand and size filters. Each part can be
+    /// left out, so every filter lists only the options that still give results with the others.
+    /// </summary>
+    private IEnumerable<Product> Matching(bool category = true, bool brand = true, bool size = true)
+    {
+        if (catalog is null || search is null)
+            return [];
+        var query = ProductSearch.Words(searchText);
+        return catalog.Products.Where(p =>
+            (!category || SelectedCategory is null || p.CategoryId == SelectedCategory)
+            && (!brand || selectedBrand is null || p.Brand == selectedBrand)
+            && (!size || selectedSize is null || p.Sizes.Contains(selectedSize))
+            && search.Matches(p, query));
+    }
+
+    /// <summary>How many products of a category (or of all of them) pass the search and the filters.</summary>
+    private int CountIn(string? categoryId) =>
+        Matching(category: false).Count(p => categoryId is null || p.CategoryId == categoryId);
+
+    /// <summary>The options of a filter with how many products each one gives; the chosen one is always kept.</summary>
+    private static List<(string Value, int Count)> Options(
+        IEnumerable<string> all, IEnumerable<Product> products, Func<Product, string, bool> has, string? chosen)
+    {
+        var list = products.ToList();
+        return all
+            .Select(value => (Value: value, Count: list.Count(p => has(p, value))))
+            .Where(o => o.Count > 0 || o.Value == chosen)
+            .ToList();
+    }
+
+    private void FiltersChanged() => scrollToTop = true;
+
+    private void ClearSearch()
+    {
+        searchText = "";
+        FiltersChanged();
+    }
+
+    private void ClearFilters()
+    {
+        searchText = "";
+        selectedBrand = null;
+        selectedSize = null;
+        FiltersChanged();
+    }
+
     private string CategoryName(string id) => catalog?.Categories.FirstOrDefault(c => c.Id == id)?.Name ?? "";
 
     private void SelectCategory(string? categoryId) =>
@@ -182,7 +315,12 @@
     {
         selectedProduct = product;
         // With a single size or presentation there is nothing to choose: it goes in the message.
-        selectedVariant = product.Variants.Count == 1 ? product.Variants[0] : null;
+        // Otherwise the size chosen in the filter, or typed in the search ("huggies xg"), comes already selected.
+        var query = ProductSearch.Words(searchText);
+        selectedVariant = product.Variants.Count == 1
+            ? product.Variants[0]
+            : product.Variants.FirstOrDefault(v => v.Size is { } size
+                && (size == selectedSize || query.Contains(size.ToLowerInvariant())));
     }
 
     private void CloseDetail() => selectedProduct = null;

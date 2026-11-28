@@ -66,10 +66,15 @@
       "variants": [
         {
           "label": "Talle RN · x 20 un.",
-          "code": null
+          "code": null,
+          "size": "RN"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Babysec",
+      "sizes": [
+        "RN"
+      ]
     },
     {
       "id": "babysec-premium-soft",
@@ -79,14 +84,21 @@
       "variants": [
         {
           "label": "Talle P · x 50 un.",
-          "code": null
+          "code": null,
+          "size": "P"
         },
         {
           "label": "Talle XXG · x 44 un.",
-          "code": "4293"
+          "code": "4293",
+          "size": "XXG"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Babysec",
+      "sizes": [
+        "P",
+        "XXG"
+      ]
     },
     {
       "id": "babysec-super-premium",
@@ -96,10 +108,15 @@
       "variants": [
         {
           "label": "Talle XXG · x 44 un.",
-          "code": null
+          "code": null,
+          "size": "XXG"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Babysec",
+      "sizes": [
+        "XXG"
+      ]
     },
     {
       "id": "babysec-ultra-sec-jumbo-pack",
@@ -109,14 +126,21 @@
       "variants": [
         {
           "label": "Talle G · x 60 un.",
-          "code": null
+          "code": null,
+          "size": "G"
         },
         {
           "label": "Talle XXG · x 50 un.",
-          "code": null
+          "code": null,
+          "size": "XXG"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Babysec",
+      "sizes": [
+        "G",
+        "XXG"
+      ]
     },
     {
       "id": "babysec-ultra-soft-jumbo-pack",
@@ -126,10 +150,15 @@
       "variants": [
         {
           "label": "Talle XG · x 52 un.",
-          "code": "4087"
+          "code": "4087",
+          "size": "XG"
         }
       ],
-      "code": "4087"
+      "code": "4087",
+      "brand": "Babysec",
+      "sizes": [
+        "XG"
+      ]
     },
     {
       "id": "duffy-bebe-cotton",
@@ -139,22 +168,33 @@
       "variants": [
         {
           "label": "Talle P · x 40 un.",
-          "code": null
+          "code": null,
+          "size": "P"
         },
         {
           "label": "Talle G · x 32 un.",
-          "code": null
+          "code": null,
+          "size": "G"
         },
         {
           "label": "Talle XG · x 28 un.",
-          "code": null
+          "code": null,
+          "size": "XG"
         },
         {
           "label": "Talle XXG · x 26 un.",
-          "code": null
+          "code": null,
+          "size": "XXG"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Duffy",
+      "sizes": [
+        "P",
+        "G",
+        "XG",
+        "XXG"
+      ]
     },
     {
       "id": "duffy-mega-cotton-ahorro",
@@ -164,26 +204,38 @@
       "variants": [
         {
           "label": "Talle M · x 52 un.",
-          "code": null
+          "code": null,
+          "size": "M"
         },
         {
           "label": "Talle G · x 48 un.",
-          "code": null
+          "code": null,
+          "size": "G"
         },
         {
           "label": "Talle G",
-          "code": "21348"
+          "code": "21348",
+          "size": "G"
         },
         {
           "label": "Talle XG · x 44 un.",
-          "code": null
+          "code": null,
+          "size": "XG"
         },
         {
           "label": "Talle XXG · x 42 un.",
-          "code": null
+          "code": null,
+          "size": "XXG"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Duffy",
+      "sizes": [
+        "M",
+        "G",
+        "XG",
+        "XXG"
+      ]
     },
     {
       "id": "estrella-panales",
@@ -193,18 +245,27 @@
       "variants": [
         {
           "label": "Talle M · x 44 un.",
-          "code": null
+          "code": null,
+          "size": "M"
         },
         {
           "label": "Talle XG · x 52 un.",
-          "code": null
+          "code": null,
+          "size": "XG"
         },
         {
           "label": "Talle XXG · x 50 un.",
-          "code": null
+          "code": null,
+          "size": "XXG"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Estrella",
+      "sizes": [
+        "M",
+        "XG",
+        "XXG"
+      ]
     },
     {
       "id": "estrella-premiun",
@@ -214,10 +275,15 @@
       "variants": [
         {
           "label": "Talle XXG · x 50 un.",
-          "code": null
+          "code": null,
+          "size": "XXG"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Estrella",
+      "sizes": [
+        "XXG"
+      ]
     },
     {
       "id": "huggies-classic-ahorro-pack",
@@ -227,26 +293,39 @@
       "variants": [
         {
           "label": "Talle M · x 68 un.",
-          "code": null
+          "code": null,
+          "size": "M"
         },
         {
           "label": "Talle G · x 60 un.",
-          "code": null
+          "code": null,
+          "size": "G"
         },
         {
           "label": "Talle XG · x 56 un.",
-          "code": null
+          "code": null,
+          "size": "XG"
         },
         {
           "label": "Talle XXG · x 54 un.",
-          "code": null
+          "code": null,
+          "size": "XXG"
         },
         {
           "label": "Talle XXXG · x 46 un.",
-          "code": null
+          "code": null,
+          "size": "XXXG"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Huggies",
+      "sizes": [
+        "M",
+        "G",
+        "XG",
+        "XXG",
+        "XXXG"
+      ]
     },
     {
       "id": "huggies-classic-jumbo-pack",
@@ -256,10 +335,15 @@
       "variants": [
         {
           "label": "Talle P · x 30 un.",
-          "code": null
+          "code": null,
+          "size": "P"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Huggies",
+      "sizes": [
+        "P"
+      ]
     },
     {
       "id": "huggies-flex-comfort",
@@ -269,34 +353,51 @@
       "variants": [
         {
           "label": "Talle RN · x 34 un.",
-          "code": null
+          "code": null,
+          "size": "RN"
         },
         {
           "label": "Talle P · x 50 un.",
-          "code": null
+          "code": null,
+          "size": "P"
         },
         {
           "label": "Talle M · x 68 un.",
-          "code": null
+          "code": null,
+          "size": "M"
         },
         {
           "label": "Talle G · x 60 un.",
-          "code": null
+          "code": null,
+          "size": "G"
         },
         {
           "label": "Talle XG · x 52 un.",
-          "code": null
+          "code": null,
+          "size": "XG"
         },
         {
           "label": "Talle XXG · x 50 un.",
-          "code": null
+          "code": null,
+          "size": "XXG"
         },
         {
           "label": "Talle XXXG · x 48 un.",
-          "code": null
+          "code": null,
+          "size": "XXXG"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Huggies",
+      "sizes": [
+        "RN",
+        "P",
+        "M",
+        "G",
+        "XG",
+        "XXG",
+        "XXXG"
+      ]
     },
     {
       "id": "huggies-natural-care",
@@ -306,18 +407,27 @@
       "variants": [
         {
           "label": "Talle P · x 50 un.",
-          "code": null
+          "code": null,
+          "size": "P"
         },
         {
           "label": "Talle M · x 68 un.",
-          "code": null
+          "code": null,
+          "size": "M"
         },
         {
           "label": "Talle G · x 60 un.",
-          "code": null
+          "code": null,
+          "size": "G"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Huggies",
+      "sizes": [
+        "P",
+        "M",
+        "G"
+      ]
     },
     {
       "id": "huggies-protect-plus",
@@ -327,30 +437,45 @@
       "variants": [
         {
           "label": "Talle P · x 50 un.",
-          "code": null
+          "code": null,
+          "size": "P"
         },
         {
           "label": "Talle M · x 68 un.",
-          "code": null
+          "code": null,
+          "size": "M"
         },
         {
           "label": "Talle G · x 54 un.",
-          "code": null
+          "code": null,
+          "size": "G"
         },
         {
           "label": "Talle XG · x 54 un.",
-          "code": null
+          "code": null,
+          "size": "XG"
         },
         {
           "label": "Talle XXG · x 44 un.",
-          "code": null
+          "code": null,
+          "size": "XXG"
         },
         {
           "label": "Talle XXXG · x 48 un.",
-          "code": null
+          "code": null,
+          "size": "XXXG"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Huggies",
+      "sizes": [
+        "P",
+        "M",
+        "G",
+        "XG",
+        "XXG",
+        "XXXG"
+      ]
     },
     {
       "id": "pampers-babysan",
@@ -360,10 +485,15 @@
       "variants": [
         {
           "label": "Talle M · x 72 un.",
-          "code": "80748917"
+          "code": "80748917",
+          "size": "M"
         }
       ],
-      "code": "80748917"
+      "code": "80748917",
+      "brand": "Pampers",
+      "sizes": [
+        "M"
+      ]
     },
     {
       "id": "panal-estrella-premium-superpack",
@@ -373,10 +503,15 @@
       "variants": [
         {
           "label": "Talle G · x 60 un.",
-          "code": "0437"
+          "code": "0437",
+          "size": "G"
         }
       ],
-      "code": "0437"
+      "code": "0437",
+      "brand": "Estrella",
+      "sizes": [
+        "G"
+      ]
     },
     {
       "id": "panal-estrella-super-pack",
@@ -386,14 +521,21 @@
       "variants": [
         {
           "label": "Talle G · x 60 un.",
-          "code": "0550"
+          "code": "0550",
+          "size": "G"
         },
         {
           "label": "Talle J · x 50 un.",
-          "code": "0498"
+          "code": "0498",
+          "size": "J"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Estrella",
+      "sizes": [
+        "G",
+        "J"
+      ]
     },
     {
       "id": "toalla-humeda-comodin-adultos",
@@ -403,10 +545,13 @@
       "variants": [
         {
           "label": "x 60un",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Comodín",
+      "sizes": []
     },
     {
       "id": "toalla-humeda-huggies",
@@ -416,10 +561,13 @@
       "variants": [
         {
           "label": "PURO Y NATURAL x 48",
-          "code": "30246989"
+          "code": "30246989",
+          "size": null
         }
       ],
-      "code": "30246989"
+      "code": "30246989",
+      "brand": "Huggies",
+      "sizes": []
     },
     {
       "id": "toalla-humedas-babysec",
@@ -429,10 +577,13 @@
       "variants": [
         {
           "label": "ULTRAFRESH x 50 UNID",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Babysec",
+      "sizes": []
     },
     {
       "id": "toallas-humedas-babysec-tripack",
@@ -442,10 +593,13 @@
       "variants": [
         {
           "label": "Ultrafresh x 150 Unid",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Babysec",
+      "sizes": []
     },
     {
       "id": "toallas-humedas-huggies",
@@ -455,14 +609,18 @@
       "variants": [
         {
           "label": "manitos y caritas",
-          "code": null
+          "code": null,
+          "size": null
         },
         {
           "label": "Triple Protec X80",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Huggies",
+      "sizes": []
     },
     {
       "id": "toallas-humedas-kimbies",
@@ -472,10 +630,13 @@
       "variants": [
         {
           "label": "x 48",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Kimbies",
+      "sizes": []
     },
     {
       "id": "pa-splashers-pos",
@@ -485,18 +646,27 @@
       "variants": [
         {
           "label": "Talle G · x 11 un.",
-          "code": "80706700"
+          "code": "80706700",
+          "size": "G"
         },
         {
           "label": "Talle XG · x 10 un.",
-          "code": "80706698"
+          "code": "80706698",
+          "size": "XG"
         },
         {
           "label": "Talle P/M · x 12 un.",
-          "code": "80706699"
+          "code": "80706699",
+          "size": "P/M"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Pampers",
+      "sizes": [
+        "P/M",
+        "G",
+        "XG"
+      ]
     },
     {
       "id": "alcohol-etilico",
@@ -506,10 +676,13 @@
       "variants": [
         {
           "label": "x 1 lts",
-          "code": "003"
+          "code": "003",
+          "size": null
         }
       ],
-      "code": "003"
+      "code": "003",
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "alcohol-etilico-frau-96",
@@ -519,10 +692,13 @@
       "variants": [
         {
           "label": "500cc",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Frau",
+      "sizes": []
     },
     {
       "id": "alcohol-porta-bialcohol",
@@ -532,10 +708,13 @@
       "variants": [
         {
           "label": "250ml",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Porta",
+      "sizes": []
     },
     {
       "id": "algabo-hisopos-biodegradable",
@@ -545,10 +724,13 @@
       "variants": [
         {
           "label": "x 24 un",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Algabo",
+      "sizes": []
     },
     {
       "id": "algodon-clasico-estrella",
@@ -558,14 +740,18 @@
       "variants": [
         {
           "label": "x 300gr",
-          "code": null
+          "code": null,
+          "size": null
         },
         {
           "label": "x 500gr",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Estrella",
+      "sizes": []
     },
     {
       "id": "algodon-precortado-baby-estrella",
@@ -575,10 +761,13 @@
       "variants": [
         {
           "label": "100gr",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Estrella",
+      "sizes": []
     },
     {
       "id": "alicate-unas-nail",
@@ -586,7 +775,9 @@
       "categoryId": "higiene-y-cuidado",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "balsamo-labial",
@@ -596,14 +787,18 @@
       "variants": [
         {
           "label": "gatito",
-          "code": null
+          "code": null,
+          "size": null
         },
         {
           "label": "rectangular",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "cepillo-de-dientes-bambu",
@@ -613,14 +808,18 @@
       "variants": [
         {
           "label": "adulto",
-          "code": null
+          "code": null,
+          "size": null
         },
         {
           "label": "niño",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "curitas-personajes",
@@ -630,10 +829,13 @@
       "variants": [
         {
           "label": "x 20un",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "curitas-q-soft",
@@ -643,10 +845,13 @@
       "variants": [
         {
           "label": "x 10 un",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "dispita-jabon-glicerina",
@@ -656,10 +861,13 @@
       "variants": [
         {
           "label": "x 90gr",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Dispita",
+      "sizes": []
     },
     {
       "id": "elite-panuelos-c-algodon",
@@ -669,10 +877,13 @@
       "variants": [
         {
           "label": "x 6 Paq.",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Elite",
+      "sizes": []
     },
     {
       "id": "guantes-talle",
@@ -680,7 +891,11 @@
       "categoryId": "higiene-y-cuidado",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": [
+        "M"
+      ]
     },
     {
       "id": "jabon-de-glicerina-estrella",
@@ -690,10 +905,13 @@
       "variants": [
         {
           "label": "en pan",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Estrella",
+      "sizes": []
     },
     {
       "id": "jabon-liquido-algabo-flores-mix",
@@ -703,10 +921,13 @@
       "variants": [
         {
           "label": "300ml",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Algabo",
+      "sizes": []
     },
     {
       "id": "jabon-liquido-coco-miel-algabo",
@@ -716,10 +937,13 @@
       "variants": [
         {
           "label": "220ml",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Algabo",
+      "sizes": []
     },
     {
       "id": "jabon-liquido-dove-baby",
@@ -729,10 +953,13 @@
       "variants": [
         {
           "label": "200ml",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Dove",
+      "sizes": []
     },
     {
       "id": "jabon-liquido-huggies",
@@ -742,10 +969,13 @@
       "variants": [
         {
           "label": "Hora de Soñar x 200 ML",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Huggies",
+      "sizes": []
     },
     {
       "id": "lux-jabon-liquido",
@@ -755,14 +985,18 @@
       "variants": [
         {
           "label": "Orquideas Negras 250ml",
-          "code": null
+          "code": null,
+          "size": null
         },
         {
           "label": "Rosa Francesa 250ml",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Lux",
+      "sizes": []
     },
     {
       "id": "lux-repiuesto-economico",
@@ -772,10 +1006,13 @@
       "variants": [
         {
           "label": "220ml",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Lux",
+      "sizes": []
     },
     {
       "id": "oleo-calcareo-estrella",
@@ -785,14 +1022,18 @@
       "variants": [
         {
           "label": "x 500ml C/ Manzanilla",
-          "code": null
+          "code": null,
+          "size": null
         },
         {
           "label": "x 950ML C/ALGODON",
-          "code": "0106"
+          "code": "0106",
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Estrella",
+      "sizes": []
     },
     {
       "id": "oleo-calcareo-sin-fragancia",
@@ -802,10 +1043,13 @@
       "variants": [
         {
           "label": "x 245gr",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "practibano-comodin",
@@ -815,14 +1059,18 @@
       "variants": [
         {
           "label": "x 10 U. C/aloe",
-          "code": null
+          "code": null,
+          "size": null
         },
         {
           "label": "x 10 U. C/manz",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Comodín",
+      "sizes": []
     },
     {
       "id": "set-de-unas-bebe-baby-care-kit",
@@ -830,7 +1078,9 @@
       "categoryId": "higiene-y-cuidado",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "set-de-unas-tiny",
@@ -838,7 +1088,9 @@
       "categoryId": "higiene-y-cuidado",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": "Tiny",
+      "sizes": []
     },
     {
       "id": "shampoo-estrella-baby",
@@ -848,14 +1100,18 @@
       "variants": [
         {
           "label": "Cabellos Suaves x 250 ML",
-          "code": null
+          "code": null,
+          "size": null
         },
         {
           "label": "Equilibrio x 250 ML",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Estrella",
+      "sizes": []
     },
     {
       "id": "st-valley-hisopos",
@@ -865,10 +1121,13 @@
       "variants": [
         {
           "label": "TUBO X 100un",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "St. Valley",
+      "sizes": []
     },
     {
       "id": "talco",
@@ -876,7 +1135,9 @@
       "categoryId": "higiene-y-cuidado",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "upa-lala",
@@ -886,10 +1147,13 @@
       "variants": [
         {
           "label": "colonia , jabon y peluche",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "woolite",
@@ -899,10 +1163,13 @@
       "variants": [
         {
           "label": "450 ml lavado maquina",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Woolite",
+      "sizes": []
     },
     {
       "id": "babygus-alfombra-plegable-piso-infantil",
@@ -910,7 +1177,9 @@
       "categoryId": "accesorios-bebe",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": "Babygus",
+      "sizes": []
     },
     {
       "id": "cepillo-limpia-mamadera",
@@ -918,7 +1187,9 @@
       "categoryId": "accesorios-bebe",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "cepillo-para-pelo-chico",
@@ -926,7 +1197,9 @@
       "categoryId": "accesorios-bebe",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "cepillo-para-pelo-grande",
@@ -934,7 +1207,9 @@
       "categoryId": "accesorios-bebe",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "chupete-con-flujo-de-aireacion",
@@ -944,10 +1219,15 @@
       "variants": [
         {
           "label": "2 y 3 anatomico y redondo",
-          "code": null
+          "code": null,
+          "size": "2"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": [
+        "2"
+      ]
     },
     {
       "id": "chupete-de-silicona-talle-1",
@@ -957,10 +1237,15 @@
       "variants": [
         {
           "label": "dispita",
-          "code": null
+          "code": null,
+          "size": "1"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Dispita",
+      "sizes": [
+        "1"
+      ]
     },
     {
       "id": "colchon-para-banera",
@@ -968,7 +1253,9 @@
       "categoryId": "accesorios-bebe",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "colero",
@@ -978,10 +1265,13 @@
       "variants": [
         {
           "label": "chicos multicolor",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "colitas-de-colores-chiquitas",
@@ -989,7 +1279,9 @@
       "categoryId": "accesorios-bebe",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "colitas-tejidas",
@@ -997,7 +1289,9 @@
       "categoryId": "accesorios-bebe",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "esponja-con-forma-para-bebe",
@@ -1005,7 +1299,9 @@
       "categoryId": "accesorios-bebe",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "mamadera-boca-ancha-anatomica",
@@ -1013,7 +1309,9 @@
       "categoryId": "accesorios-bebe",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "mordillo-dispita-refrig-osito-elefante",
@@ -1021,7 +1319,9 @@
       "categoryId": "accesorios-bebe",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": "Dispita",
+      "sizes": []
     },
     {
       "id": "mordillo-dispita-refrig-tricolor",
@@ -1029,7 +1329,9 @@
       "categoryId": "accesorios-bebe",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": "Dispita",
+      "sizes": []
     },
     {
       "id": "peine-y-cepillo-stile",
@@ -1037,7 +1339,9 @@
       "categoryId": "accesorios-bebe",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "pelela-multifun-c-imagen-y-manija",
@@ -1045,7 +1349,9 @@
       "categoryId": "accesorios-bebe",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "plato-termico-c-cuchara-c-temperatura",
@@ -1053,7 +1359,9 @@
       "categoryId": "accesorios-bebe",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "reductor-de-inodoro",
@@ -1061,7 +1369,9 @@
       "categoryId": "accesorios-bebe",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "trabitas-color",
@@ -1071,10 +1381,13 @@
       "variants": [
         {
           "label": "4 unidades",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "vaso-de-aprendizaje",
@@ -1084,10 +1397,13 @@
       "variants": [
         {
           "label": "dispita",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Dispita",
+      "sizes": []
     },
     {
       "id": "vaso-de-aprendizaje-azul",
@@ -1095,7 +1411,9 @@
       "categoryId": "accesorios-bebe",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "biker-beige",
@@ -1103,7 +1421,9 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "biker-rosa-talle-6",
@@ -1111,7 +1431,11 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": [
+        "6"
+      ]
     },
     {
       "id": "biker-rosa-talle-8",
@@ -1119,7 +1443,11 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": [
+        "8"
+      ]
     },
     {
       "id": "biker-talle-8-beige",
@@ -1127,7 +1455,11 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": [
+        "8"
+      ]
     },
     {
       "id": "body-buditas",
@@ -1135,7 +1467,9 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "body-buditas-salchi",
@@ -1143,7 +1477,9 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "body-lunares",
@@ -1151,7 +1487,9 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "body-musculosa-big-dino",
@@ -1159,7 +1497,9 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "campera-plush-rosa",
@@ -1169,10 +1509,13 @@
       "variants": [
         {
           "label": "naranjo",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "conjunto-body-y-pantalon-bebe",
@@ -1180,7 +1523,9 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "conjunto-ochila-animales-selva-amarillo",
@@ -1188,7 +1533,9 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "conjunto-ochila-recibidor-con-bolsa-20-off",
@@ -1196,7 +1543,9 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "manta-polar-bebe",
@@ -1204,7 +1553,9 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "media-coa-coa-bebe",
@@ -1214,10 +1565,16 @@
       "variants": [
         {
           "label": "Lisa Talle 00",
-          "code": null
+          "code": null,
+          "size": "00"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": [
+        "00",
+        "0"
+      ]
     },
     {
       "id": "medias-termicas-floyd",
@@ -1225,7 +1582,9 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "pijama-dalmatas",
@@ -1233,7 +1592,9 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "remera-nino-talle-4-5-anos-play",
@@ -1241,7 +1602,11 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": [
+        "4-5"
+      ]
     },
     {
       "id": "remera-sandia",
@@ -1249,7 +1614,9 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "remera-varon",
@@ -1257,7 +1624,9 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "ropa-lucia",
@@ -1267,10 +1636,13 @@
       "variants": [
         {
           "label": "bodys y short",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "short-azul-rustico",
@@ -1278,7 +1650,9 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "short-bordo",
@@ -1286,7 +1660,9 @@
       "categoryId": "ropa",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "burbujero",
@@ -1294,7 +1670,9 @@
       "categoryId": "juguetes",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "muneca-tiny",
@@ -1304,10 +1682,13 @@
       "variants": [
         {
           "label": "muñeca",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Tiny",
+      "sizes": []
     },
     {
       "id": "pelota-de-capitan-america",
@@ -1315,7 +1696,9 @@
       "categoryId": "juguetes",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "rompecabezas-de-gallina",
@@ -1323,7 +1706,9 @@
       "categoryId": "juguetes",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "set-para-armar-pulseras",
@@ -1331,7 +1716,9 @@
       "categoryId": "juguetes",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "stiker-con-gemas",
@@ -1339,7 +1726,9 @@
       "categoryId": "juguetes",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "telefono-musical-gus-gus",
@@ -1347,7 +1736,9 @@
       "categoryId": "juguetes",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "tiny-formas-de-yeso",
@@ -1355,7 +1746,9 @@
       "categoryId": "juguetes",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": "Tiny",
+      "sizes": []
     },
     {
       "id": "tiny-pintura-infantil",
@@ -1363,7 +1756,9 @@
       "categoryId": "juguetes",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": "Tiny",
+      "sizes": []
     },
     {
       "id": "tiny-sticker",
@@ -1371,7 +1766,9 @@
       "categoryId": "juguetes",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": "Tiny",
+      "sizes": []
     },
     {
       "id": "tiny-sticker-unicornio",
@@ -1379,7 +1776,9 @@
       "categoryId": "juguetes",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": "Tiny",
+      "sizes": []
     },
     {
       "id": "doncella-aposito-post-parto",
@@ -1389,10 +1788,13 @@
       "variants": [
         {
           "label": "x 10un",
-          "code": "51600"
+          "code": "51600",
+          "size": null
         }
       ],
-      "code": "51600"
+      "code": "51600",
+      "brand": "Doncella",
+      "sizes": []
     },
     {
       "id": "doncella-protector-mamario",
@@ -1402,10 +1804,13 @@
       "variants": [
         {
           "label": "x 24un.",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Doncella",
+      "sizes": []
     },
     {
       "id": "nursicare-protector-mamario",
@@ -1413,7 +1818,9 @@
       "categoryId": "maternidad",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": "Nursicare",
+      "sizes": []
     },
     {
       "id": "racionador-de-leche-3-picos",
@@ -1421,7 +1828,9 @@
       "categoryId": "maternidad",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     },
     {
       "id": "sacaleches-altomom",
@@ -1429,7 +1838,9 @@
       "categoryId": "maternidad",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": "Altomom",
+      "sizes": []
     },
     {
       "id": "protector-diario-alwais",
@@ -1439,18 +1850,23 @@
       "variants": [
         {
           "label": "x 15 un",
-          "code": null
+          "code": null,
+          "size": null
         },
         {
           "label": "x 40 un",
-          "code": null
+          "code": null,
+          "size": null
         },
         {
           "label": "x 80 un",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Always",
+      "sizes": []
     },
     {
       "id": "protector-diario-calipso",
@@ -1460,10 +1876,13 @@
       "variants": [
         {
           "label": "x 50 un",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Calipso",
+      "sizes": []
     },
     {
       "id": "protector-diario-kotex",
@@ -1473,10 +1892,13 @@
       "variants": [
         {
           "label": "x 60 UN",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Kotex",
+      "sizes": []
     },
     {
       "id": "protector-diario-kotex-largos",
@@ -1486,10 +1908,13 @@
       "variants": [
         {
           "label": "x 20 un",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Kotex",
+      "sizes": []
     },
     {
       "id": "toalla-femenina-alwais",
@@ -1499,14 +1924,18 @@
       "variants": [
         {
           "label": "nocturnas",
-          "code": null
+          "code": null,
+          "size": null
         },
         {
           "label": "triple proteccion",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Always",
+      "sizes": []
     },
     {
       "id": "toalla-femenina-nosotras-clas-rapisec",
@@ -1516,10 +1945,13 @@
       "variants": [
         {
           "label": "x 16",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Nosotras",
+      "sizes": []
     },
     {
       "id": "toalla-femenina-nosotras-clasica",
@@ -1529,10 +1961,13 @@
       "variants": [
         {
           "label": "x 8 UN",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Nosotras",
+      "sizes": []
     },
     {
       "id": "comodin-anatomico-adulto",
@@ -1542,10 +1977,15 @@
       "variants": [
         {
           "label": "Talle EG · x 16 un.",
-          "code": null
+          "code": null,
+          "size": "EG"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Comodín",
+      "sizes": [
+        "EG"
+      ]
     },
     {
       "id": "comodin-anatomico-adultos",
@@ -1555,10 +1995,15 @@
       "variants": [
         {
           "label": "Talle G · x 16 un.",
-          "code": null
+          "code": null,
+          "size": "G"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Comodín",
+      "sizes": [
+        "G"
+      ]
     },
     {
       "id": "comodin-aposito-de-incontinencia-extrema",
@@ -1568,10 +2013,15 @@
       "variants": [
         {
           "label": "Talle EG",
-          "code": null
+          "code": null,
+          "size": "EG"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Comodín",
+      "sizes": [
+        "EG"
+      ]
     },
     {
       "id": "comodin-apositos-incontinencia-fuerte",
@@ -1579,7 +2029,9 @@
       "categoryId": "panal-adulto",
       "photo": null,
       "variants": [],
-      "code": null
+      "code": null,
+      "brand": "Comodín",
+      "sizes": []
     },
     {
       "id": "comodin-basico-adultos",
@@ -1589,14 +2041,21 @@
       "variants": [
         {
           "label": "Talle G · x 50 un.",
-          "code": null
+          "code": null,
+          "size": "G"
         },
         {
           "label": "Talle XG · x 50 un.",
-          "code": null
+          "code": null,
+          "size": "XG"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Comodín",
+      "sizes": [
+        "G",
+        "XG"
+      ]
     },
     {
       "id": "comodin-ropa-interior-descartable",
@@ -1606,18 +2065,26 @@
       "variants": [
         {
           "label": "Talle G-XG · x 16 un.",
-          "code": null
+          "code": null,
+          "size": "G-XG"
         },
         {
           "label": "Talle P/M · x 16 un.",
-          "code": null
+          "code": null,
+          "size": "P/M"
         },
         {
           "label": "Talle P/M · x 8 un.",
-          "code": null
+          "code": null,
+          "size": "P/M"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Comodín",
+      "sizes": [
+        "P/M",
+        "G-XG"
+      ]
     },
     {
       "id": "plenitud-clasicc-adultos-juvenil",
@@ -1627,10 +2094,15 @@
       "variants": [
         {
           "label": "Talle M · x 16 un.",
-          "code": null
+          "code": null,
+          "size": "M"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Plenitud",
+      "sizes": [
+        "M"
+      ]
     },
     {
       "id": "plenitud-protect-adulto-juvenil",
@@ -1640,10 +2112,15 @@
       "variants": [
         {
           "label": "Talle M · x 16 un.",
-          "code": null
+          "code": null,
+          "size": "M"
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Plenitud",
+      "sizes": [
+        "M"
+      ]
     },
     {
       "id": "zaleas-comodin",
@@ -1653,10 +2130,13 @@
       "variants": [
         {
           "label": "x 10",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": "Comodín",
+      "sizes": []
     },
     {
       "id": "leche-avant",
@@ -1666,10 +2146,61 @@
       "variants": [
         {
           "label": "x 800gr",
-          "code": null
+          "code": null,
+          "size": null
         }
       ],
-      "code": null
+      "code": null,
+      "brand": null,
+      "sizes": []
     }
+  ],
+  "brands": [
+    "Huggies",
+    "Pampers",
+    "Babysec",
+    "Duffy",
+    "Estrella",
+    "Kimbies",
+    "Comodín",
+    "Plenitud",
+    "Always",
+    "Kotex",
+    "Nosotras",
+    "Calipso",
+    "Doncella",
+    "Nursicare",
+    "Altomom",
+    "Dispita",
+    "Babygus",
+    "Tiny",
+    "Algabo",
+    "Dove",
+    "Lux",
+    "Elite",
+    "Frau",
+    "Porta",
+    "St. Valley",
+    "Woolite"
+  ],
+  "sizes": [
+    "RN",
+    "P",
+    "P/M",
+    "M",
+    "G",
+    "G-XG",
+    "XG",
+    "XXG",
+    "XXXG",
+    "J",
+    "EG",
+    "00",
+    "0",
+    "1",
+    "2",
+    "4-5",
+    "6",
+    "8"
   ]
 }

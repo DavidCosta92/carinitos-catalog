@@ -5,7 +5,10 @@ It is a catalog only: there are no prices, no stock and no checkout. Every produ
 question already written. The user interface is in **Spanish (Argentina)**; the code and documentation are in English.
 
 - Hero with the store's logo, categories on the left (a scrollable row on phones) and the product cards in the middle.
-- Clicking a card opens a detail view with a large photo and the product's sizes or presentations.
+- A search box that filters as you type (ignoring accents) plus brand and size filters. The filters and the category
+  counts only offer what still gives results, so they narrow down together.
+- Clicking a card opens a detail view with a large photo and the product's sizes or presentations; choosing one adds it,
+  with the store's product code, to the WhatsApp message.
 - Footer with WhatsApp, Instagram and directions (Google Maps).
 
 Built with .NET 10 and **Blazor WebAssembly**, published as static files to **GitHub Pages**.
@@ -28,7 +31,9 @@ The store's database lives on the store's computer and is **never committed**. T
 store database (.db)  ──►  Catalog.Exporter  ──►  wwwroot/data/catalog.json + wwwroot/img/products/*.webp  ──►  git push  ──►  GitHub Pages
 ```
 
-Only product names, categories, sizes and photos are exported. Prices, stock, customers and sales stay in the database.
+Only product names, categories, brands, sizes, product codes and photos are exported. Prices, stock, customers and sales
+stay in the database. Brands are recognized from the product name with the list in `Brands` (`src/Catalog.Exporter/Support.cs`):
+add a brand there when a new one arrives at the store.
 
 ## Updating the catalog
 

@@ -139,8 +139,83 @@ internal static class Categories
     public static string Label(string type) => Known.FirstOrDefault(k => k.Type == type).Label ?? Text.TitleCase(type);
 }
 
+/// <summary>
+/// The brands the catalog's brand filter knows, found by a word of the product name (or its description).
+/// Each brand lists the words that identify it, including abbreviations and spellings used in the store's data.
+/// </summary>
+internal static class Brands
+{
+    private static readonly (string Name, string[] Words)[] Known =
+    [
+        ("Huggies", ["HUGGIES", "HUGG"]),
+        ("Pampers", ["PAMPERS", "SPLASHERS"]),
+        ("Babysec", ["BABYSEC"]),
+        ("Duffy", ["DUFFY"]),
+        ("Estrella", ["ESTRELLA"]),
+        ("Kimbies", ["KIMBIES"]),
+        ("Comodín", ["COMODIN"]),
+        ("Plenitud", ["PLENITUD"]),
+        ("Always", ["ALWAYS", "ALWAIS"]),
+        ("Kotex", ["KOTEX"]),
+        ("Nosotras", ["NOSOTRAS"]),
+        ("Calipso", ["CALIPSO"]),
+        ("Doncella", ["DONCELLA"]),
+        ("Nursicare", ["NURSICARE"]),
+        ("Altomom", ["ALTOMOM"]),
+        ("Dispita", ["DISPITA"]),
+        ("Babygus", ["BABYGUS"]),
+        ("Tiny", ["TINY"]),
+        ("Algabo", ["ALGABO"]),
+        ("Dove", ["DOVE"]),
+        ("Lux", ["LUX"]),
+        ("Elite", ["ELITE"]),
+        ("Frau", ["FRAU"]),
+        ("Porta", ["PORTA"]),
+        ("St. Valley", ["VALLEY", "STVALLEY"]),
+        ("Woolite", ["WOOLITE"]),
+    ];
+
+    public static IReadOnlyList<string> Order => Known.Select(k => k.Name).ToList();
+
+    public static string? Find(IEnumerable<ProductRow> rows)
+    {
+        var list = rows.ToList();
+        return FindIn(list.Select(r => r.Name)) ?? FindIn(list.Select(r => r.Description));
+    }
+
+    private static string? FindIn(IEnumerable<string> texts)
+    {
+        var words = texts.SelectMany(Text.Words).ToHashSet();
+        return Known.FirstOrDefault(k => k.Words.Any(words.Contains)).Name;
+    }
+}
+
+/// <summary>The order of sizes in the size filter: baby diaper sizes first, then adult sizes, then clothing sizes.</summary>
+internal static class Sizes
+{
+    private static readonly string[] Known = ["RN", "P", "P/M", "M", "G", "G-XG", "XG", "XXG", "XXXG", "J", "EG"];
+
+    public static int Order(string size)
+    {
+        var index = Array.IndexOf(Known, size);
+        if (index >= 0)
+            return index;
+        // Clothing sizes are numbers ("00", "4-5", "6"): after the letters, smallest first.
+        var digits = new string(size.TakeWhile(char.IsDigit).ToArray());
+        return digits.Length > 0 && int.TryParse(digits, out var number)
+            ? 100 + number * 10 + (size.StartsWith("00", StringComparison.Ordinal) ? -10 : 0)
+            : 10_000;
+    }
+}
+
 internal static partial class Text
 {
+    /// <summary>The words of a text, normalized (upper case, no accents): "St.Valley Hisopos" gives STVALLEY, HISOPOS.</summary>
+    public static IEnumerable<string> Words(string text) =>
+        ProductClassifier.Normalize(text).Replace(".", "").Split(WordSeparators, StringSplitOptions.RemoveEmptyEntries);
+
+    private static readonly char[] WordSeparators = [' ', ',', '-', '/', '(', ')', '|', '&'];
+
     private static readonly HashSet<string> Acronyms =
         ["RN", "P", "M", "G", "XG", "XXG", "XXXG", "EG", "J", "XL", "XXL", "S", "L", "UN", "ML", "GR", "CC", "LT", "LTS"];
     private static readonly HashSet<string> LowerCaseWords = ["x", "de", "del", "con", "y", "para", "la", "el", "en", "por"];

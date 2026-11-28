@@ -67,7 +67,7 @@ foreach (var group in groups)
     var variants = group.Items
         .OrderBy(x => x.Traits.Size is { } size && sizeOrder.Contains(size) ? sizeOrder.IndexOf(size) : int.MaxValue)
         .ThenBy(x => x.Row.Description, spanish)
-        .Select(x => new Variant(Text.Variant(x.Row.Description, x.Traits), Text.Code(x.Row.Code)))
+        .Select(x => new Variant(Text.Variant(x.Row.Description, x.Traits), Text.Code(x.Row.Code), x.Traits.Size))
         .Where(v => v.Label.Length > 0)
         .DistinctBy(v => v.Label)
         .ToList();
@@ -75,6 +75,13 @@ foreach (var group in groups)
     // A card-level code only when it is unambiguous: every row of the card has the same one.
     var codes = group.Items.Select(x => Text.Code(x.Row.Code)).Distinct().ToList();
     var productCode = codes.Count == 1 ? codes[0] : null;
+
+    var sizes = group.Items
+        .Select(x => x.Traits.Size)
+        .OfType<string>()
+        .Distinct()
+        .OrderBy(Sizes.Order)
+        .ToList();
 
     string? photo = null;
     if (photos.Find(group.Id, group.Items.Select(x => x.Row)) is { } source)
@@ -87,7 +94,8 @@ foreach (var group in groups)
         missingPhotos.Add(group);
     }
 
-    products.Add(new Product(group.Id, group.Name, Text.Slug(group.Type), photo, variants, productCode));
+    products.Add(new Product(group.Id, group.Name, Text.Slug(group.Type), photo, variants, productCode,
+        Brands.Find(group.Items.Select(x => x.Row)), sizes));
 }
 
 var categories = groups
@@ -95,7 +103,12 @@ var categories = groups
     .Select(c => new Category(Text.Slug(c.Key), Categories.Label(c.Key), c.Count()))
     .ToList();
 
-var catalog = new CatalogData(DateTime.Now.ToString("dd/MM/yyyy", CultureInfo.InvariantCulture), categories, products);
+// The filters list brands and sizes in a fixed order, and only those the catalog has.
+var brandsInUse = Brands.Order.Where(b => products.Any(p => p.Brand == b)).ToList();
+var sizesInUse = products.SelectMany(p => p.Sizes).Distinct().OrderBy(Sizes.Order).ToList();
+
+var catalog = new CatalogData(DateTime.Now.ToString("dd/MM/yyyy", CultureInfo.InvariantCulture), categories, products,
+    brandsInUse, sizesInUse);
 var dataDir = Path.Combine(wwwroot, "data");
 Directory.CreateDirectory(dataDir);
 // Accented letters are written as is (not ñ), so the file stays readable in diffs.
@@ -115,6 +128,7 @@ File.WriteAllLines(missingList,
 
 Console.WriteLine($"Database: {databasePath}");
 Console.WriteLine($"{products.Count} products ({rows.Count} database rows) in {categories.Count} categories.");
+Console.WriteLine($"{products.Count(p => p.Brand is not null)} with a known brand ({brandsInUse.Count} brands), sizes: {string.Join(' ', sizesInUse)}.");
 Console.WriteLine($"{products.Count - missingPhotos.Count} with a photo, {missingPhotos.Count} without (see {missingList}).");
 Console.WriteLine($"Written: {Path.Combine(dataDir, "catalog.json")}");
 return 0;
