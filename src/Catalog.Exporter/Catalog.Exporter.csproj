@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- Source folder of the desktop app. The exporter reuses its product classifier so the website's
+         categories match the app's. Override with: dotnet build -p:DesktopAppDir=<path>\ -->
+    <DesktopAppDir Condition="'$(DesktopAppDir)' == ''">$(MSBuildThisFileDirectory)..\..\..\dotnet\panialera\</DesktopAppDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Catalog.Models\Catalog.Models.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.15" />
+    <PackageReference Include="SkiaSharp" Version="3.119.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="$(DesktopAppDir)Services\ProductClassifier.cs" Link="Shared\ProductClassifier.cs" />
+  </ItemGroup>
+
+  <Target Name="CheckDesktopApp" BeforeTargets="BeforeBuild" Condition="!Exists('$(DesktopAppDir)Services\ProductClassifier.cs')">
+    <Error Text="ProductClassifier.cs was not found in '$(DesktopAppDir)Services'. The exporter needs the desktop app's source code: pass its folder with -p:DesktopAppDir=&lt;path&gt;\ ." />
+  </Target>
+
+</Project>
