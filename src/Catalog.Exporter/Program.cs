@@ -67,10 +67,14 @@ foreach (var group in groups)
     var variants = group.Items
         .OrderBy(x => x.Traits.Size is { } size && sizeOrder.Contains(size) ? sizeOrder.IndexOf(size) : int.MaxValue)
         .ThenBy(x => x.Row.Description, spanish)
-        .Select(x => Text.Variant(x.Row.Description, x.Traits))
-        .Where(v => v.Length > 0)
-        .Distinct()
+        .Select(x => new Variant(Text.Variant(x.Row.Description, x.Traits), Text.Code(x.Row.Code)))
+        .Where(v => v.Label.Length > 0)
+        .DistinctBy(v => v.Label)
         .ToList();
+
+    // A card-level code only when it is unambiguous: every row of the card has the same one.
+    var codes = group.Items.Select(x => Text.Code(x.Row.Code)).Distinct().ToList();
+    var productCode = codes.Count == 1 ? codes[0] : null;
 
     string? photo = null;
     if (photos.Find(group.Id, group.Items.Select(x => x.Row)) is { } source)
@@ -83,7 +87,7 @@ foreach (var group in groups)
         missingPhotos.Add(group);
     }
 
-    products.Add(new Product(group.Id, group.Name, Text.Slug(group.Type), photo, variants));
+    products.Add(new Product(group.Id, group.Name, Text.Slug(group.Type), photo, variants, productCode));
 }
 
 var categories = groups

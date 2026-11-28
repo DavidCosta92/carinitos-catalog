@@ -52,13 +52,13 @@
                     @foreach (var product in VisibleProducts)
                     {
                         <article class="card" tabindex="0" aria-label="Ver detalle de @product.Name"
-                                 @onclick="() => selectedProduct = product" @onkeydown="e => OnCardKeyDown(e, product)">
+                                 @onclick="() => OpenDetail(product)" @onkeydown="e => OnCardKeyDown(e, product)">
                             <div class="card-photo"><ProductPhoto Product="product" /></div>
                             <div class="card-body">
                                 <span class="badge">@CategoryName(product.CategoryId)</span>
                                 <h3>@product.Name</h3>
                                 <p class="summary">@Summary(product)</p>
-                                <a class="whatsapp-button" href="@Business.WhatsAppLink(product.Name)" target="_blank" rel="noopener"
+                                <a class="whatsapp-button" href="@Business.WhatsAppLink(Inquiry(product, null))" target="_blank" rel="noopener"
                                    @onclick:stopPropagation="true">
                                     <Icon Name="whatsapp" />Consultar
                                 </a>
@@ -86,20 +86,28 @@
             <div class="detail-body">
                 <span class="badge">@CategoryName(detail.CategoryId)</span>
                 <h3 id="detail-name">@detail.Name</h3>
+                @if (detail.Variants.Count > 1)
+                {
+                    <p class="variants-hint">@(IsSized(detail) ? "Elegí el talle" : "Elegí la presentación") y lo sumamos a tu consulta</p>
+                }
                 @if (detail.Variants.Count > 0)
                 {
-                    <ul class="variants">
+                    <div class="variants" role="radiogroup" aria-label="@(IsSized(detail) ? "Talles" : "Presentaciones")">
                         @foreach (var variant in detail.Variants)
                         {
-                            <li>@variant</li>
+                            var isSelected = variant == selectedVariant;
+                            <button class="variant @(isSelected ? "selected" : "")" role="radio" aria-checked="@isSelected"
+                                    @onclick="() => ToggleVariant(variant)">
+                                <span class="check" aria-hidden="true"></span>@variant.Label
+                            </button>
                         }
-                    </ul>
+                    </div>
                 }
                 else
                 {
                     <p class="summary">Escribinos y te contamos todo sobre este producto.</p>
                 }
-                <a class="whatsapp-button large" href="@Business.WhatsAppLink(detail.Name)" target="_blank" rel="noopener">
+                <a class="whatsapp-button large" href="@Business.WhatsAppLink(Inquiry(detail, selectedVariant))" target="_blank" rel="noopener">
                     <Icon Name="whatsapp" />Consultar por WhatsApp
                 </a>
             </div>
@@ -115,6 +123,7 @@
     private CatalogData? catalog;
     private bool loadError;
     private Product? selectedProduct;
+    private Variant? selectedVariant;
     private Product? focusedProduct;
     private string? shownCategory;
     private ElementReference detailBackdrop;
@@ -169,22 +178,42 @@
     private void SelectCategory(string? categoryId) =>
         Navigation.NavigateTo(Navigation.GetUriWithQueryParameter("category", categoryId));
 
+    private void OpenDetail(Product product)
+    {
+        selectedProduct = product;
+        // With a single size or presentation there is nothing to choose: it goes in the message.
+        selectedVariant = product.Variants.Count == 1 ? product.Variants[0] : null;
+    }
+
     private void CloseDetail() => selectedProduct = null;
+
+    private void ToggleVariant(Variant variant) => selectedVariant = variant == selectedVariant ? null : variant;
+
+    private static bool IsSized(Product product) =>
+        product.Variants.All(v => v.Label.StartsWith("Talle ", StringComparison.Ordinal));
+
+    /// <summary>
+    /// What the WhatsApp message asks about: the product, the chosen size or presentation and the store's code,
+    /// so the store knows exactly which item it is. Example: "Huggies Classic Ahorro Pack · Talle G · x 60 un. (cód. 1234)".
+    /// </summary>
+    private static string Inquiry(Product product, Variant? variant)
+    {
+        variant ??= product.Variants.Count == 1 ? product.Variants[0] : null;
+        var text = variant is null ? product.Name : $"{product.Name} · {variant.Label}";
+        var code = variant?.Code ?? product.Code;
+        return code is null ? text : $"{text} (cód. {code})";
+    }
 
     /// <summary>Short line under the product name: the sizes for diapers, otherwise the presentation(s).</summary>
     private static string Summary(Product product)
     {
-        var sizes = product.Variants
-            .Where(v => v.StartsWith("Talle ", StringComparison.Ordinal))
-            .Select(v => v["Talle ".Length..].Split(' ')[0])
-            .ToList();
-        if (sizes.Count > 1 && sizes.Count == product.Variants.Count)
-            return "Talles " + string.Join(" · ", sizes);
+        if (product.Variants.Count > 1 && IsSized(product))
+            return "Talles " + string.Join(" · ", product.Variants.Select(v => v.Label["Talle ".Length..].Split(' ')[0]));
 
         return product.Variants.Count switch
         {
             0 => "Tocá para ver el detalle",
-            1 => product.Variants[0],
+            1 => product.Variants[0].Label,
             var count => $"{count} presentaciones",
         };
     }
@@ -192,7 +221,7 @@
     private void OnCardKeyDown(KeyboardEventArgs e, Product product)
     {
         if (e.Key is "Enter" or " ")
-            selectedProduct = product;
+            OpenDetail(product);
     }
 
     private void OnDetailKeyDown(KeyboardEventArgs e)

@@ -167,11 +167,14 @@ internal static partial class Text
         return string.Join(' ', words);
     }
 
+    /// <summary>The store's product code, or null when the row has none.</summary>
+    public static string? Code(string? code) => string.IsNullOrWhiteSpace(code) ? null : code.Trim();
+
     /// <summary>The line shown for each size or presentation in the product detail (in Spanish, for customers).</summary>
     public static string Variant(string description, ProductTraits traits)
     {
         if (traits.Type.StartsWith("Pañal", StringComparison.Ordinal) && traits.Size is { } size)
-            return $"Talle {size}" + (traits.PackUnits is { } units ? $" · {units} unidades" : "");
+            return $"Talle {size}" + (traits.PackUnits is { } units ? $" · x {units} un." : "");
 
         var text = SizePrefix().Replace(Spaces().Replace(description, " ").Trim(), "");
         if (text is "" or "0")
