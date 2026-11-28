@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pañalera Cariñitos · Catálogo</title>
+    <meta name="description" content="Catálogo de productos de Pañalera Cariñitos, San Juan: pañales, higiene, accesorios y más. Consultas por WhatsApp." />
+    <meta name="theme-color" content="#F47B9F" />
+    <!-- The GitHub Pages workflow rewrites this to "/<repository>/" when the site is published under a sub-path. -->
+    <base href="/" />
+    <link rel="icon" type="image/png" href="img/logo.png" />
+    <link rel="preload" id="webassembly" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Fredoka:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/app.css" />
+    <script type="importmap"></script>
+</head>
+
+<body>
+    <div id="app">
+        <div class="splash">
+            <img src="img/logo.png" alt="Pañalera Cariñitos" />
+            <div class="progress"><span></span></div>
+            <p>Cargando catálogo…</p>
+        </div>
+    </div>
+
+    <div id="blazor-error-ui">
+        Ocurrió un error inesperado.
+        <a href="." class="reload">Volver a cargar</a>
+        <span class="dismiss">×</span>
+    </div>
+    <script src="js/catalog.js"></script>
+    <script src="_framework/blazor.webassembly#[.{fingerprint}].js"></script>
+</body>
+
+</html>

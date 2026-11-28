@@ -1,0 +1,31 @@
+@* The product photo or, while it has none, an illustration of its category. *@
+@if (Product.Photo is { } photo)
+{
+    <img src="@photo" alt="@Product.Name" loading="lazy" />
+}
+else
+{
+    var (emoji, color) = Placeholders.GetValueOrDefault(Product.CategoryId, ("💛", "#FDE3EC"));
+    <div class="no-photo" aria-hidden="true"><span style="--placeholder-color:@color">@emoji</span></div>
+}
+
+@code {
+    [Parameter, EditorRequired]
+    public Product Product { get; set; } = default!;
+
+    // Keyed by category id (the slug the exporter writes).
+    private static readonly Dictionary<string, (string Emoji, string Color)> Placeholders = new()
+    {
+        ["panal-bebe"] = ("👶", "#FDE3EC"),
+        ["toallitas-humedas"] = ("🧻", "#D8F1F0"),
+        ["panal-de-pileta"] = ("🏊", "#D8F1F0"),
+        ["higiene-y-cuidado"] = ("🧴", "#ECE5F5"),
+        ["accesorios-bebe"] = ("🍼", "#FFF0C9"),
+        ["ropa"] = ("🧦", "#FDE3EC"),
+        ["juguetes"] = ("🧸", "#FFF0C9"),
+        ["maternidad"] = ("🤱", "#ECE5F5"),
+        ["higiene-femenina"] = ("🌸", "#FDE3EC"),
+        ["panal-adulto"] = ("💜", "#ECE5F5"),
+        ["alimentos"] = ("🥣", "#FFF0C9"),
+    };
+}

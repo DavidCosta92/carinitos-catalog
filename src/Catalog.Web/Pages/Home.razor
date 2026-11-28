@@ -1,0 +1,203 @@
+@page "/"
+@inject HttpClient Http
+@inject BusinessInfo Business
+@inject NavigationManager Navigation
+@inject IJSRuntime JS
+
+@* The user interface is in Spanish (Argentina): the site is for the store's customers. *@
+<PageTitle>@Business.Name · Catálogo</PageTitle>
+
+<div class="app">
+    <header class="hero">
+        <div class="hero-content">
+            <img class="logo" src="img/logo.png" alt="@Business.Name" />
+            <p class="tagline">@Business.Tagline</p>
+        </div>
+    </header>
+
+    <div class="layout">
+        <nav class="sidebar" aria-label="Categorías">
+            <h2>Categorías</h2>
+            <div class="category-list">
+                <button class="category @(SelectedCategory is null ? "active" : "")" aria-pressed="@(SelectedCategory is null)"
+                        @onclick="() => SelectCategory(null)">
+                    <span>Todos</span><span class="count">@(catalog?.Products.Count ?? 0)</span>
+                </button>
+                @foreach (var category in catalog?.Categories ?? [])
+                {
+                    <button class="category @(SelectedCategory == category.Id ? "active" : "")" aria-pressed="@(SelectedCategory == category.Id)"
+                            @onclick="() => SelectCategory(category.Id)">
+                        <span>@category.Name</span><span class="count">@category.Count</span>
+                    </button>
+                }
+            </div>
+        </nav>
+
+        <main class="product-list">
+            @if (loadError)
+            {
+                <p class="status">No se pudo cargar el catálogo. Probá de nuevo en un rato.</p>
+            }
+            else if (catalog is null)
+            {
+                <p class="status">Cargando productos…</p>
+            }
+            else
+            {
+                <div class="list-header">
+                    <h1>@(SelectedCategory is null ? "Todos los productos" : CategoryName(SelectedCategory))</h1>
+                    <span>@VisibleProducts.Count() @(VisibleProducts.Count() == 1 ? "producto" : "productos")</span>
+                </div>
+                <div class="product-grid">
+                    @foreach (var product in VisibleProducts)
+                    {
+                        <article class="card" tabindex="0" aria-label="Ver detalle de @product.Name"
+                                 @onclick="() => selectedProduct = product" @onkeydown="e => OnCardKeyDown(e, product)">
+                            <div class="card-photo"><ProductPhoto Product="product" /></div>
+                            <div class="card-body">
+                                <span class="badge">@CategoryName(product.CategoryId)</span>
+                                <h3>@product.Name</h3>
+                                <p class="summary">@Summary(product)</p>
+                                <a class="whatsapp-button" href="@Business.WhatsAppLink(product.Name)" target="_blank" rel="noopener"
+                                   @onclick:stopPropagation="true">
+                                    <Icon Name="whatsapp" />Consultar
+                                </a>
+                            </div>
+                        </article>
+                    }
+                </div>
+            }
+        </main>
+    </div>
+
+    <footer class="footer">
+        <a class="social" href="@Business.WhatsAppLink()" target="_blank" rel="noopener"><Icon Name="whatsapp" /><span>@Business.WhatsAppDisplay</span></a>
+        <a class="social" href="@Business.InstagramLink" target="_blank" rel="noopener"><Icon Name="instagram" /><span>@("@" + Business.Instagram)</span></a>
+        <a class="social" href="@Business.MapsLink" target="_blank" rel="noopener"><Icon Name="map" /><span>Cómo llegar</span></a>
+    </footer>
+</div>
+
+@if (selectedProduct is { } detail)
+{
+    <div class="detail-backdrop" tabindex="-1" @ref="detailBackdrop" @onclick="CloseDetail" @onkeydown="OnDetailKeyDown">
+        <div class="detail" role="dialog" aria-modal="true" aria-labelledby="detail-name" @onclick:stopPropagation="true">
+            <button class="close" aria-label="Cerrar" @onclick="CloseDetail">×</button>
+            <div class="detail-photo"><ProductPhoto Product="detail" /></div>
+            <div class="detail-body">
+                <span class="badge">@CategoryName(detail.CategoryId)</span>
+                <h3 id="detail-name">@detail.Name</h3>
+                @if (detail.Variants.Count > 0)
+                {
+                    <ul class="variants">
+                        @foreach (var variant in detail.Variants)
+                        {
+                            <li>@variant</li>
+                        }
+                    </ul>
+                }
+                else
+                {
+                    <p class="summary">Escribinos y te contamos todo sobre este producto.</p>
+                }
+                <a class="whatsapp-button large" href="@Business.WhatsAppLink(detail.Name)" target="_blank" rel="noopener">
+                    <Icon Name="whatsapp" />Consultar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+}
+
+@code {
+    /// <summary>The selected category is kept in the address (?category=panal-bebe) so a category can be shared.</summary>
+    [SupplyParameterFromQuery(Name = "category")]
+    public string? SelectedCategory { get; set; }
+
+    private CatalogData? catalog;
+    private bool loadError;
+    private Product? selectedProduct;
+    private Product? focusedProduct;
+    private string? shownCategory;
+    private ElementReference detailBackdrop;
+
+    private IEnumerable<Product> VisibleProducts =>
+        catalog is null ? []
+        : SelectedCategory is null ? catalog.Products
+        : catalog.Products.Where(p => p.CategoryId == SelectedCategory);
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            catalog = await Http.GetFromJsonAsync<CatalogData>("data/catalog.json");
+        }
+        catch (Exception ex) when (ex is HttpRequestException or System.Text.Json.JsonException or NotSupportedException)
+        {
+            loadError = true;
+        }
+    }
+
+    protected override void OnParametersSet()
+    {
+        if (catalog is not null && SelectedCategory is not null && catalog.Categories.All(c => c.Id != SelectedCategory))
+            SelectedCategory = null;
+    }
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        // When the category changes (or the data arrives), scroll the list to the top and keep the category in view.
+        var categoryKey = SelectedCategory ?? "*";
+        if (catalog is not null && categoryKey != shownCategory)
+        {
+            shownCategory = categoryKey;
+            await JS.InvokeVoidAsync("catalog.showSelectedCategory");
+        }
+
+        // Focus the detail when it opens so Escape closes it.
+        if (selectedProduct is not null && selectedProduct != focusedProduct)
+        {
+            focusedProduct = selectedProduct;
+            await detailBackdrop.FocusAsync();
+        }
+        else if (selectedProduct is null)
+        {
+            focusedProduct = null;
+        }
+    }
+
+    private string CategoryName(string id) => catalog?.Categories.FirstOrDefault(c => c.Id == id)?.Name ?? "";
+
+    private void SelectCategory(string? categoryId) =>
+        Navigation.NavigateTo(Navigation.GetUriWithQueryParameter("category", categoryId));
+
+    private void CloseDetail() => selectedProduct = null;
+
+    /// <summary>Short line under the product name: the sizes for diapers, otherwise the presentation(s).</summary>
+    private static string Summary(Product product)
+    {
+        var sizes = product.Variants
+            .Where(v => v.StartsWith("Talle ", StringComparison.Ordinal))
+            .Select(v => v["Talle ".Length..].Split(' ')[0])
+            .ToList();
+        if (sizes.Count > 1 && sizes.Count == product.Variants.Count)
+            return "Talles " + string.Join(" · ", sizes);
+
+        return product.Variants.Count switch
+        {
+            0 => "Tocá para ver el detalle",
+            1 => product.Variants[0],
+            var count => $"{count} presentaciones",
+        };
+    }
+
+    private void OnCardKeyDown(KeyboardEventArgs e, Product product)
+    {
+        if (e.Key is "Enter" or " ")
+            selectedProduct = product;
+    }
+
+    private void OnDetailKeyDown(KeyboardEventArgs e)
+    {
+        if (e.Key == "Escape")
+            CloseDetail();
+    }
+}

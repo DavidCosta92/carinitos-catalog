@@ -1,0 +1,1168 @@
+{
+  "generatedOn": "27/11/2026",
+  "categories": [
+    {
+      "id": "panal-bebe",
+      "name": "Pañales de bebé",
+      "count": 16
+    },
+    {
+      "id": "toallitas-humedas",
+      "name": "Toallitas húmedas",
+      "count": 6
+    },
+    {
+      "id": "panal-de-pileta",
+      "name": "Pañales de pileta",
+      "count": 1
+    },
+    {
+      "id": "higiene-y-cuidado",
+      "name": "Higiene y cuidado",
+      "count": 31
+    },
+    {
+      "id": "accesorios-bebe",
+      "name": "Accesorios",
+      "count": 21
+    },
+    {
+      "id": "ropa",
+      "name": "Ropa",
+      "count": 22
+    },
+    {
+      "id": "juguetes",
+      "name": "Juguetes",
+      "count": 11
+    },
+    {
+      "id": "maternidad",
+      "name": "Maternidad",
+      "count": 5
+    },
+    {
+      "id": "higiene-femenina",
+      "name": "Higiene femenina",
+      "count": 7
+    },
+    {
+      "id": "panal-adulto",
+      "name": "Pañales de adultos",
+      "count": 9
+    },
+    {
+      "id": "alimentos",
+      "name": "Alimentos",
+      "count": 1
+    }
+  ],
+  "products": [
+    {
+      "id": "babysec-premium",
+      "name": "Babysec Premium",
+      "categoryId": "panal-bebe",
+      "photo": null,
+      "variants": [
+        "Talle RN · 20 unidades"
+      ]
+    },
+    {
+      "id": "babysec-premium-soft",
+      "name": "Babysec Premium Soft",
+      "categoryId": "panal-bebe",
+      "photo": null,
+      "variants": [
+        "Talle P · 50 unidades",
+        "Talle XXG · 44 unidades"
+      ]
+    },
+    {
+      "id": "babysec-super-premium",
+      "name": "Babysec Super Premium",
+      "categoryId": "panal-bebe",
+      "photo": null,
+      "variants": [
+        "Talle XXG · 44 unidades"
+      ]
+    },
+    {
+      "id": "babysec-ultra-sec-jumbo-pack",
+      "name": "Babysec Ultra Sec Jumbo Pack",
+      "categoryId": "panal-bebe",
+      "photo": null,
+      "variants": [
+        "Talle G · 60 unidades",
+        "Talle XXG · 50 unidades"
+      ]
+    },
+    {
+      "id": "babysec-ultra-soft-jumbo-pack",
+      "name": "Babysec Ultra Soft Jumbo Pack",
+      "categoryId": "panal-bebe",
+      "photo": null,
+      "variants": [
+        "Talle XG · 52 unidades"
+      ]
+    },
+    {
+      "id": "duffy-bebe-cotton",
+      "name": "Duffy Bebe Cotton",
+      "categoryId": "panal-bebe",
+      "photo": null,
+      "variants": [
+        "Talle P · 40 unidades",
+        "Talle G · 32 unidades",
+        "Talle XG · 28 unidades",
+        "Talle XXG · 26 unidades"
+      ]
+    },
+    {
+      "id": "duffy-mega-cotton-ahorro",
+      "name": "Duffy Mega Cotton Ahorro",
+      "categoryId": "panal-bebe",
+      "photo": null,
+      "variants": [
+        "Talle M · 52 unidades",
+        "Talle G · 48 unidades",
+        "Talle XG · 44 unidades",
+        "Talle XXG · 42 unidades"
+      ]
+    },
+    {
+      "id": "estrella-panales",
+      "name": "Estrella Pañales",
+      "categoryId": "panal-bebe",
+      "photo": null,
+      "variants": [
+        "Talle M · 44 unidades",
+        "Talle XG · 52 unidades",
+        "Talle XXG · 50 unidades"
+      ]
+    },
+    {
+      "id": "estrella-premiun",
+      "name": "Estrella Premiun",
+      "categoryId": "panal-bebe",
+      "photo": null,
+      "variants": [
+        "Talle XXG · 50 unidades"
+      ]
+    },
+    {
+      "id": "huggies-classic-ahorro-pack",
+      "name": "Huggies Classic Ahorro Pack",
+      "categoryId": "panal-bebe",
+      "photo": "img/products/huggies-classic-ahorro-pack.webp",
+      "variants": [
+        "Talle M · 68 unidades",
+        "Talle G · 60 unidades",
+        "Talle XG · 56 unidades",
+        "Talle XXG · 54 unidades",
+        "Talle XXXG · 46 unidades"
+      ]
+    },
+    {
+      "id": "huggies-classic-jumbo-pack",
+      "name": "Huggies Classic Jumbo Pack",
+      "categoryId": "panal-bebe",
+      "photo": null,
+      "variants": [
+        "Talle P · 30 unidades"
+      ]
+    },
+    {
+      "id": "huggies-flex-comfort",
+      "name": "Huggies Flex Comfort",
+      "categoryId": "panal-bebe",
+      "photo": "img/products/huggies-flex-comfort.webp",
+      "variants": [
+        "Talle RN · 34 unidades",
+        "Talle P · 50 unidades",
+        "Talle M · 68 unidades",
+        "Talle G · 60 unidades",
+        "Talle XG · 52 unidades",
+        "Talle XXG · 50 unidades",
+        "Talle XXXG · 48 unidades"
+      ]
+    },
+    {
+      "id": "huggies-natural-care",
+      "name": "Huggies Natural Care",
+      "categoryId": "panal-bebe",
+      "photo": "img/products/huggies-natural-care.webp",
+      "variants": [
+        "Talle P · 50 unidades",
+        "Talle M · 68 unidades",
+        "Talle G · 60 unidades"
+      ]
+    },
+    {
+      "id": "huggies-protect-plus",
+      "name": "Huggies Protect Plus",
+      "categoryId": "panal-bebe",
+      "photo": "img/products/huggies-protect-plus.webp",
+      "variants": [
+        "Talle P · 50 unidades",
+        "Talle M · 68 unidades",
+        "Talle G · 54 unidades",
+        "Talle XG · 54 unidades",
+        "Talle XXG · 44 unidades",
+        "Talle XXXG · 48 unidades"
+      ]
+    },
+    {
+      "id": "pampers-babysan",
+      "name": "Pampers Babysan M x 72",
+      "categoryId": "panal-bebe",
+      "photo": null,
+      "variants": [
+        "Talle M · 72 unidades"
+      ]
+    },
+    {
+      "id": "panal-estrella-super-pack",
+      "name": "Pañal Estrella Super Pack",
+      "categoryId": "panal-bebe",
+      "photo": null,
+      "variants": [
+        "Talle G · 60 unidades",
+        "Talle J · 50 unidades"
+      ]
+    },
+    {
+      "id": "toalla-humeda-comodin-adultos",
+      "name": "Toalla Humeda Comodin Adultos",
+      "categoryId": "toallitas-humedas",
+      "photo": null,
+      "variants": [
+        "x 60un"
+      ]
+    },
+    {
+      "id": "toalla-humeda-huggies",
+      "name": "Toalla Humeda Huggies",
+      "categoryId": "toallitas-humedas",
+      "photo": null,
+      "variants": [
+        "PURO Y NATURAL x 48"
+      ]
+    },
+    {
+      "id": "toalla-humedas-babysec",
+      "name": "Toalla Humedas Babysec",
+      "categoryId": "toallitas-humedas",
+      "photo": null,
+      "variants": [
+        "ULTRAFRESH x 50 UNID"
+      ]
+    },
+    {
+      "id": "toallas-humedas-babysec-tripack",
+      "name": "Toallas Humedas Babysec Tripack",
+      "categoryId": "toallitas-humedas",
+      "photo": null,
+      "variants": [
+        "Ultrafresh x 150 Unid"
+      ]
+    },
+    {
+      "id": "toallas-humedas-huggies",
+      "name": "Toallas Humedas Huggies",
+      "categoryId": "toallitas-humedas",
+      "photo": null,
+      "variants": [
+        "manitos y caritas",
+        "Triple Protec X80"
+      ]
+    },
+    {
+      "id": "toallas-humedas-kimbies",
+      "name": "Toallas Humedas Kimbies",
+      "categoryId": "toallitas-humedas",
+      "photo": null,
+      "variants": [
+        "x 48"
+      ]
+    },
+    {
+      "id": "pa-splashers-pos",
+      "name": "Pa Splashers Pos XG X10",
+      "categoryId": "panal-de-pileta",
+      "photo": null,
+      "variants": [
+        "Talle G · 11 unidades",
+        "Talle XG · 10 unidades",
+        "Talle P/M · 12 unidades"
+      ]
+    },
+    {
+      "id": "alcohol-etilico",
+      "name": "Alcohol Etilico",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "x 1 lts"
+      ]
+    },
+    {
+      "id": "alcohol-etilico-frau-96",
+      "name": "Alcohol Etilico Frau 96°",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "500cc"
+      ]
+    },
+    {
+      "id": "alcohol-porta-bialcohol",
+      "name": "Alcohol Porta",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "250ml"
+      ]
+    },
+    {
+      "id": "algabo-hisopos-biodegradable",
+      "name": "Algabo Hisopos Biodegradable",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "x 24 un"
+      ]
+    },
+    {
+      "id": "algodon-clasico-estrella",
+      "name": "Algodon Clasico Estrella",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "x 300gr",
+        "x 500gr"
+      ]
+    },
+    {
+      "id": "algodon-precortado-baby-estrella",
+      "name": "Algodon Precortado Baby Estrella",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "100gr"
+      ]
+    },
+    {
+      "id": "alicate-unas-nail",
+      "name": "Alicate Uñas Nail",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "balsamo-labial",
+      "name": "Balsamo Labial",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "gatito",
+        "rectangular"
+      ]
+    },
+    {
+      "id": "cepillo-de-dientes-bambu",
+      "name": "Cepillo de Dientes Bambu",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "adulto",
+        "niño"
+      ]
+    },
+    {
+      "id": "curitas-personajes",
+      "name": "Curitas Personajes",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "x 20un"
+      ]
+    },
+    {
+      "id": "curitas-q-soft",
+      "name": "Curitas Q-soft",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "x 10 un"
+      ]
+    },
+    {
+      "id": "dispita-jabon-glicerina",
+      "name": "Dispita Jabon Glicerina",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "x 90gr"
+      ]
+    },
+    {
+      "id": "elite-panuelos-c-algodon",
+      "name": "Elite Pañuelos C/algodon",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "x 6 Paq."
+      ]
+    },
+    {
+      "id": "guantes-talle",
+      "name": "Guantes Talle M x 100",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "jabon-de-glicerina-estrella",
+      "name": "Jabon de Glicerina Estrella",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "en pan"
+      ]
+    },
+    {
+      "id": "jabon-liquido-algabo-flores-mix",
+      "name": "Jabon Liquido Algabo Flores Mix",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "300ml"
+      ]
+    },
+    {
+      "id": "jabon-liquido-coco-miel-algabo",
+      "name": "Jabon Liquido Coco\u0026miel Algabo",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "220ml"
+      ]
+    },
+    {
+      "id": "jabon-liquido-dove-baby",
+      "name": "Jabon Liquido Dove Baby",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "200ml"
+      ]
+    },
+    {
+      "id": "jabon-liquido-huggies",
+      "name": "Jabon Liquido Huggies",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "Hora de Soñar x 200 ML"
+      ]
+    },
+    {
+      "id": "lux-jabon-liquido",
+      "name": "Lux Jabon Liquido",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "Orquideas Negras 250ml",
+        "Rosa Francesa 250ml"
+      ]
+    },
+    {
+      "id": "lux-repiuesto-economico",
+      "name": "Lux Repiuesto Economico",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "220ml"
+      ]
+    },
+    {
+      "id": "oleo-calcareo-estrella",
+      "name": "Oleo Calcareo Estrella",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "x 500ml C/ Manzanilla",
+        "x 950ML C/ALGODON"
+      ]
+    },
+    {
+      "id": "oleo-calcareo-sin-fragancia",
+      "name": "Oleo Calcareo Sin Fragancia",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "x 245gr"
+      ]
+    },
+    {
+      "id": "practibano-comodin",
+      "name": "Practibaño Comodin",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "x 10 U. C/aloe",
+        "x 10 U. C/manz"
+      ]
+    },
+    {
+      "id": "set-de-unas-bebe-baby-care-kit",
+      "name": "Set de Uñas Bebe",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "set-de-unas-tiny",
+      "name": "Set de Uñas Tiny",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "shampoo-estrella-baby",
+      "name": "Shampoo Estrella Baby",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "Cabellos Suaves x 250 ML",
+        "Equilibrio x 250 ML"
+      ]
+    },
+    {
+      "id": "st-valley-hisopos",
+      "name": "St.valley Hisopos",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "TUBO X 100un"
+      ]
+    },
+    {
+      "id": "talco",
+      "name": "Talco x 150gr",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "upa-lala",
+      "name": "Upa Lala",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "colonia , jabon y peluche"
+      ]
+    },
+    {
+      "id": "woolite",
+      "name": "Woolite",
+      "categoryId": "higiene-y-cuidado",
+      "photo": null,
+      "variants": [
+        "450 ml lavado maquina"
+      ]
+    },
+    {
+      "id": "babygus-alfombra-plegable-piso-infantil",
+      "name": "Babygus Alfombra Plegable Piso Infantil",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "cepillo-limpia-mamadera",
+      "name": "Cepillo Limpia Mamadera",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "cepillo-para-pelo-chico",
+      "name": "Cepillo para Pelo Chico",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "cepillo-para-pelo-grande",
+      "name": "Cepillo para Pelo Grande",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "chupete-con-flujo-de-aireacion",
+      "name": "Chupete con Flujo de Aireacion",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": [
+        "2 y 3 anatomico y redondo"
+      ]
+    },
+    {
+      "id": "chupete-de-silicona-talle-1",
+      "name": "Chupete de Silicona Talle 1",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": [
+        "dispita"
+      ]
+    },
+    {
+      "id": "colchon-para-banera",
+      "name": "Colchon para Bañera",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "colero",
+      "name": "Colero",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": [
+        "chicos multicolor"
+      ]
+    },
+    {
+      "id": "colitas-de-colores-chiquitas",
+      "name": "Colitas de Colores Chiquitas",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "colitas-tejidas",
+      "name": "Colitas Tejidas",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "esponja-con-forma-para-bebe",
+      "name": "Esponja con Forma para Bebe",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "mamadera-boca-ancha-anatomica",
+      "name": "Mamadera Boca Ancha Anatomica",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "mordillo-dispita-refrig-osito-elefante",
+      "name": "Mordillo Dispita Refrig Osito, Elefante",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "mordillo-dispita-refrig-tricolor",
+      "name": "Mordillo Dispita Refrig Tricolor",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "peine-y-cepillo-stile",
+      "name": "Peine y Cepillo Stile",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "pelela-multifun-c-imagen-y-manija",
+      "name": "Pelela Multifun C/ Imagen y Manija",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "plato-termico-c-cuchara-c-temperatura",
+      "name": "Plato Termico C/ Cuchara C/temperatura",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "reductor-de-inodoro",
+      "name": "Reductor de Inodoro",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "trabitas-color",
+      "name": "Trabitas Color",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": [
+        "4 unidades"
+      ]
+    },
+    {
+      "id": "vaso-de-aprendizaje",
+      "name": "Vaso de Aprendizaje",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": [
+        "dispita"
+      ]
+    },
+    {
+      "id": "vaso-de-aprendizaje-azul",
+      "name": "Vaso de Aprendizaje Azul",
+      "categoryId": "accesorios-bebe",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "biker-beige",
+      "name": "Biker Beige",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "biker-rosa-talle-6",
+      "name": "Biker Rosa Talle 6",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "biker-rosa-talle-8",
+      "name": "Biker Rosa Talle 8",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "biker-talle-8-beige",
+      "name": "Biker Talle 8 Beige",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "body-buditas",
+      "name": "Body Buditas",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "body-buditas-salchi",
+      "name": "Body Buditas Salchi",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "body-lunares",
+      "name": "Body Lunares",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "body-musculosa-big-dino",
+      "name": "Body Musculosa Big Dino",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "campera-plush-rosa",
+      "name": "Campera Plush Rosa",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": [
+        "naranjo"
+      ]
+    },
+    {
+      "id": "conjunto-body-y-pantalon-bebe",
+      "name": "Conjunto Body y Pantalon Bebe",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "conjunto-ochila-animales-selva-amarillo",
+      "name": "Conjunto Ochila Animales Selva Amarillo",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "conjunto-ochila-recibidor-con-bolsa-20-off",
+      "name": "Conjunto Ochila Recibidor con Bolsa 20 Off",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "manta-polar-bebe",
+      "name": "Manta Polar Bebe",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "media-coa-coa-bebe",
+      "name": "Media Coa Coa Bebe",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": [
+        "Lisa Talle 00"
+      ]
+    },
+    {
+      "id": "medias-termicas-floyd",
+      "name": "Medias Termicas Floyd",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "pijama-dalmatas",
+      "name": "Pijama Dalmatas",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "remera-nino-talle-4-5-anos-play",
+      "name": "Remera Niño Talle 4-5 Años Play",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "remera-sandia",
+      "name": "Remera Sandia",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "remera-varon",
+      "name": "Remera Varon",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "ropa-lucia",
+      "name": "Ropa Lucia",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": [
+        "bodys y short"
+      ]
+    },
+    {
+      "id": "short-azul-rustico",
+      "name": "Short Azul Rustico",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "short-bordo",
+      "name": "Short Bordo",
+      "categoryId": "ropa",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "burbujero",
+      "name": "Burbujero x 3",
+      "categoryId": "juguetes",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "muneca-tiny",
+      "name": "Muñeca Tiny",
+      "categoryId": "juguetes",
+      "photo": null,
+      "variants": [
+        "muñeca"
+      ]
+    },
+    {
+      "id": "pelota-de-capitan-america",
+      "name": "Pelota de Capitan America",
+      "categoryId": "juguetes",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "rompecabezas-de-gallina",
+      "name": "Rompecabezas de Gallina",
+      "categoryId": "juguetes",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "set-para-armar-pulseras",
+      "name": "Set para Armar Pulseras",
+      "categoryId": "juguetes",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "stiker-con-gemas",
+      "name": "Stiker con Gemas",
+      "categoryId": "juguetes",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "telefono-musical-gus-gus",
+      "name": "Telefono Musical Gus Gus",
+      "categoryId": "juguetes",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "tiny-formas-de-yeso",
+      "name": "Tiny Formas de Yeso",
+      "categoryId": "juguetes",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "tiny-pintura-infantil",
+      "name": "Tiny Pintura Infantil",
+      "categoryId": "juguetes",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "tiny-sticker",
+      "name": "Tiny Sticker",
+      "categoryId": "juguetes",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "tiny-sticker-unicornio",
+      "name": "Tiny Sticker Unicornio",
+      "categoryId": "juguetes",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "doncella-aposito-post-parto",
+      "name": "Doncella Aposito Post Parto",
+      "categoryId": "maternidad",
+      "photo": null,
+      "variants": [
+        "x 10un"
+      ]
+    },
+    {
+      "id": "doncella-protector-mamario",
+      "name": "Doncella Protector Mamario",
+      "categoryId": "maternidad",
+      "photo": null,
+      "variants": [
+        "x 24un."
+      ]
+    },
+    {
+      "id": "nursicare-protector-mamario",
+      "name": "Nursicare Protector Mamario",
+      "categoryId": "maternidad",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "racionador-de-leche-3-picos",
+      "name": "Racionador de Leche 3 Picos",
+      "categoryId": "maternidad",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "sacaleches-altomom",
+      "name": "Sacaleches Altomom",
+      "categoryId": "maternidad",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "protector-diario-alwais",
+      "name": "Protector Diario Alwais",
+      "categoryId": "higiene-femenina",
+      "photo": null,
+      "variants": [
+        "x 15 un",
+        "x 40 un",
+        "x 80 un"
+      ]
+    },
+    {
+      "id": "protector-diario-calipso",
+      "name": "Protector Diario Calipso",
+      "categoryId": "higiene-femenina",
+      "photo": null,
+      "variants": [
+        "x 50 un"
+      ]
+    },
+    {
+      "id": "protector-diario-kotex",
+      "name": "Protector Diario Kotex",
+      "categoryId": "higiene-femenina",
+      "photo": null,
+      "variants": [
+        "x 60 UN"
+      ]
+    },
+    {
+      "id": "protector-diario-kotex-largos",
+      "name": "Protector Diario Kotex Largos",
+      "categoryId": "higiene-femenina",
+      "photo": null,
+      "variants": [
+        "x 20 un"
+      ]
+    },
+    {
+      "id": "toalla-femenina-alwais",
+      "name": "Toalla Femenina Alwais",
+      "categoryId": "higiene-femenina",
+      "photo": null,
+      "variants": [
+        "nocturnas",
+        "triple proteccion"
+      ]
+    },
+    {
+      "id": "toalla-femenina-nosotras-clas-rapisec",
+      "name": "Toalla Femenina Nosotras Clas.rapisec",
+      "categoryId": "higiene-femenina",
+      "photo": null,
+      "variants": [
+        "x 16"
+      ]
+    },
+    {
+      "id": "toalla-femenina-nosotras-clasica",
+      "name": "Toalla Femenina Nosotras Clasica",
+      "categoryId": "higiene-femenina",
+      "photo": null,
+      "variants": [
+        "x 8 UN"
+      ]
+    },
+    {
+      "id": "comodin-anatomico-adulto",
+      "name": "Comodin Anatomico Adulto",
+      "categoryId": "panal-adulto",
+      "photo": null,
+      "variants": [
+        "Talle EG · 16 unidades"
+      ]
+    },
+    {
+      "id": "comodin-anatomico-adultos",
+      "name": "Comodin Anatomico Adultos",
+      "categoryId": "panal-adulto",
+      "photo": null,
+      "variants": [
+        "Talle G · 16 unidades"
+      ]
+    },
+    {
+      "id": "comodin-aposito-de-incontinencia-extrema",
+      "name": "Comodin Aposito de Incontinencia Extrema",
+      "categoryId": "panal-adulto",
+      "photo": null,
+      "variants": [
+        "Talle EG"
+      ]
+    },
+    {
+      "id": "comodin-apositos-incontinencia-fuerte",
+      "name": "Comodin Apositos Incontinencia Fuerte",
+      "categoryId": "panal-adulto",
+      "photo": null,
+      "variants": []
+    },
+    {
+      "id": "comodin-basico-adultos",
+      "name": "Comodin Basico Adultos",
+      "categoryId": "panal-adulto",
+      "photo": null,
+      "variants": [
+        "Talle G · 50 unidades",
+        "Talle XG · 50 unidades"
+      ]
+    },
+    {
+      "id": "comodin-ropa-interior-descartable",
+      "name": "Comodin Ropa Interior Descartable",
+      "categoryId": "panal-adulto",
+      "photo": null,
+      "variants": [
+        "Talle G-XG · 16 unidades",
+        "Talle P/M · 16 unidades",
+        "Talle P/M · 8 unidades"
+      ]
+    },
+    {
+      "id": "plenitud-clasicc-adultos-juvenil",
+      "name": "Plenitud Clasicc Adultos- Juvenil",
+      "categoryId": "panal-adulto",
+      "photo": null,
+      "variants": [
+        "Talle M · 16 unidades"
+      ]
+    },
+    {
+      "id": "plenitud-protect-adulto-juvenil",
+      "name": "Plenitud Protect Adulto-juvenil",
+      "categoryId": "panal-adulto",
+      "photo": null,
+      "variants": [
+        "Talle M · 16 unidades"
+      ]
+    },
+    {
+      "id": "zaleas-comodin",
+      "name": "Zaleas Comodin",
+      "categoryId": "panal-adulto",
+      "photo": null,
+      "variants": [
+        "x 10"
+      ]
+    },
+    {
+      "id": "leche-avant",
+      "name": "Leche Avant",
+      "categoryId": "alimentos",
+      "photo": null,
+      "variants": [
+        "x 800gr"
+      ]
+    }
+  ]
+}
