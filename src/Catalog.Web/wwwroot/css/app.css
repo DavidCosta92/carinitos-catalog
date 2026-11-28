@@ -405,12 +405,64 @@ h1:focus { outline: none; }
 }
 .social:hover { background: rgba(255, 255, 255, .26); }
 .social svg { flex: none; width: 20px; height: 20px; margin-top: -2px; }
+button.social { border: 0; font-family: inherit; line-height: inherit; cursor: pointer; }
+
+/* Opening hours, deliveries and address (opened from the footer) */
+.info {
+  position: relative;
+  width: min(480px, 100%);
+  max-height: 100%;
+  overflow: auto;
+  padding: 30px 30px 26px;
+  background: #fff;
+  border-radius: 28px;
+  box-shadow: 0 24px 60px rgba(60, 30, 90, .3);
+}
+.info h2, .info h3 { display: flex; align-items: center; gap: 10px; margin: 0; font-family: "Fredoka", sans-serif; color: var(--violet-dark); }
+.info h2 { margin: 0 44px 16px 0; font-size: 27px; line-height: 1.1; }
+.info h3 { margin-bottom: 4px; font-size: 20px; }
+.info h2 svg, .info h3 svg { flex: none; width: 26px; height: 26px; color: var(--pink); }
+.info h3 svg { width: 24px; height: 24px; color: var(--teal); }
+.hours { display: flex; flex-direction: column; gap: 6px; margin: 0 0 18px; }
+.hours > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 14px; padding: 9px 14px 7px; border: 2px solid var(--line); border-radius: 14px; }
+.hours dt { display: flex; align-items: center; gap: 8px; font-weight: 800; color: var(--violet-dark); }
+.hours dd { margin: 0; font-weight: 600; }
+.hours .today { border-color: var(--pink); background: #FDE3EC; }
+.today-tag { padding: 1px 8px 0; border-radius: 20px; background: var(--pink); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: .5px; text-transform: uppercase; }
+.delivery { margin: 0 0 16px; padding: 14px 16px 12px; border-radius: 18px; background: #E8F6F5; }
+.delivery p { margin: 0; font-size: 15px; }
+.delivery .delivery-hours { font-size: 17px; font-weight: 800; color: var(--text); }
+.address { display: flex; align-items: flex-start; gap: 8px; margin: 0 0 18px; font-weight: 600; color: var(--muted); }
+.address svg { flex: none; width: 20px; height: 20px; margin-top: 1px; color: var(--violet); }
+.info-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.info-actions .whatsapp-button { flex: 1 1 auto; padding: 10px 18px 8px; font-size: 16px; }
+.maps-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex: 1 1 auto;
+  padding: 10px 18px 8px;
+  border-radius: 40px;
+  background: var(--line);
+  color: var(--violet-dark);
+  font-weight: 700;
+  font-size: 16px;
+  text-decoration: none;
+}
+.maps-button:hover { background: #E8D9E6; }
+.maps-button svg { flex: none; width: 20px; height: 20px; margin-top: -2px; }
+.maps-button:focus-visible, .info .whatsapp-button:focus-visible { outline: 3px solid var(--violet-dark); outline-offset: 2px; }
 
 /* Loading screen (while the app downloads) and the not-found page */
 .splash { height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; }
 .splash img { width: min(260px, 60vw); }
 .splash p { margin: 0; font-weight: 700; color: var(--violet-dark); }
 .progress { width: 200px; height: 10px; overflow: hidden; border-radius: 10px; background: var(--line); }
+/* Plain-HTML store information for crawlers without JavaScript; it sits below the splash and the app replaces it */
+.static-info { max-width: 720px; margin: 0 auto; padding: 24px 20px 40px; }
+.static-info h1, .static-info h2 { font-family: "Fredoka", sans-serif; color: var(--violet-dark); }
+.static-info a { color: var(--pink-text); }
 .progress span { display: block; width: var(--blazor-load-percentage, 10%); height: 100%; background: var(--pink); transition: width .1s; }
 
 #blazor-error-ui {
@@ -478,4 +530,7 @@ h1:focus { outline: none; }
   .footer { gap: 6px; padding: 8px 10px; }
   .social { gap: 5px; padding: 6px 10px 4px; font-size: 13px; }
   .social svg { width: 17px; height: 17px; }
+  .info { padding: 22px 18px 18px; border-radius: 24px; }
+  .info h2 { font-size: 23px; }
+  .hours > div { padding: 8px 12px 6px; }
 }

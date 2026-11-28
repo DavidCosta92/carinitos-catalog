@@ -4,12 +4,132 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pañalera Cariñitos · Catálogo</title>
-    <meta name="description" content="Catálogo de productos de Pañalera Cariñitos, San Juan: pañales, higiene, accesorios y más. Consultas por WhatsApp." />
+    <title>Pañalera Cariñitos · Pañales y productos de bebé en San Juan</title>
+    <meta name="description" content="Pañalera Cariñitos, en San Juan capital (Catamarca 1200 Norte): pañales de bebé y de adultos, toallitas, higiene, accesorios, ropa, juguetes y leches. Envíos y retiros todos los días, incluso feriados, de 8 a 22 h. Consultas por WhatsApp." />
     <meta name="theme-color" content="#F47B9F" />
     <!-- The GitHub Pages workflow rewrites this to "/<repository>/" when the site is published under a sub-path. -->
     <base href="/" />
+    <link rel="canonical" href="https://davidcosta92.github.io/carinitos-catalog/" />
     <link rel="icon" type="image/png" href="img/logo.png" />
+
+    <!-- Link previews (WhatsApp, Instagram, Facebook) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:site_name" content="Pañalera Cariñitos" />
+    <meta property="og:title" content="Pañalera Cariñitos · Catálogo de productos" />
+    <meta property="og:description" content="Pañales, toallitas, higiene y más en San Juan. Envíos todos los días de 8 a 22 h. Consultá por WhatsApp." />
+    <meta property="og:url" content="https://davidcosta92.github.io/carinitos-catalog/" />
+    <meta property="og:image" content="https://davidcosta92.github.io/carinitos-catalog/img/logo.png" />
+    <meta name="twitter:card" content="summary" />
+
+    <!--
+        Structured data (schema.org) describing the store, so search engines and AI assistants can read its address,
+        hours and services without running the app. Keep it in sync with the "Business" section of appsettings.json.
+    -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Store",
+      "@id": "https://davidcosta92.github.io/carinitos-catalog/#store",
+      "name": "Pañalera Cariñitos",
+      "description": "Pañalera en San Juan capital: pañales de bebé y de adultos, toallitas húmedas, higiene y cuidado, accesorios, ropa, juguetes, maternidad y leches. Envíos a domicilio y retiros en el local con cita previa, todos los días, incluso feriados, de 8 a 22 h.",
+      "url": "https://davidcosta92.github.io/carinitos-catalog/",
+      "logo": "https://davidcosta92.github.io/carinitos-catalog/img/logo.png",
+      "image": "https://davidcosta92.github.io/carinitos-catalog/img/logo.png",
+      "telephone": "+54 9 264 679-0412",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Catamarca 1200 Norte, Intertorre 3B-4A, planta baja",
+        "addressLocality": "San Juan",
+        "addressRegion": "San Juan",
+        "addressCountry": "AR"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": -31.520679, "longitude": -68.5331071 },
+      "hasMap": "https://maps.google.com/?cid=8329313158417357285",
+      "sameAs": [
+        "https://www.instagram.com/panaleracarinitos1/",
+        "https://maps.google.com/?cid=8329313158417357285"
+      ],
+      "areaServed": { "@type": "City", "name": "San Juan" },
+      "knowsLanguage": "es",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["https://schema.org/Monday", "https://schema.org/Tuesday", "https://schema.org/Wednesday", "https://schema.org/Thursday", "https://schema.org/Friday"],
+          "opens": "11:00",
+          "closes": "12:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["https://schema.org/Monday", "https://schema.org/Tuesday", "https://schema.org/Wednesday", "https://schema.org/Thursday", "https://schema.org/Friday"],
+          "opens": "18:00",
+          "closes": "20:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "https://schema.org/Saturday",
+          "opens": "11:00",
+          "closes": "12:30"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+54 9 264 679-0412",
+        "url": "https://wa.me/5492646790412",
+        "availableLanguage": "es"
+      },
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Envío a domicilio",
+            "description": "Envíos a domicilio con cita previa por WhatsApp, todos los días, incluso feriados.",
+            "areaServed": { "@type": "City", "name": "San Juan" },
+            "hoursAvailable": {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["https://schema.org/Monday", "https://schema.org/Tuesday", "https://schema.org/Wednesday", "https://schema.org/Thursday", "https://schema.org/Friday", "https://schema.org/Saturday", "https://schema.org/Sunday", "https://schema.org/PublicHolidays"],
+              "opens": "08:00",
+              "closes": "22:00"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Retiro en el local",
+            "description": "Retiro de pedidos en el local con cita previa por WhatsApp, todos los días, incluso feriados.",
+            "hoursAvailable": {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["https://schema.org/Monday", "https://schema.org/Tuesday", "https://schema.org/Wednesday", "https://schema.org/Thursday", "https://schema.org/Friday", "https://schema.org/Saturday", "https://schema.org/Sunday", "https://schema.org/PublicHolidays"],
+              "opens": "08:00",
+              "closes": "22:00"
+            }
+          }
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Catálogo de Pañalera Cariñitos",
+        "itemListElement": [
+          { "@type": "OfferCatalog", "name": "Pañales de bebé" },
+          { "@type": "OfferCatalog", "name": "Toallitas húmedas" },
+          { "@type": "OfferCatalog", "name": "Pañales de pileta" },
+          { "@type": "OfferCatalog", "name": "Higiene y cuidado del bebé" },
+          { "@type": "OfferCatalog", "name": "Accesorios para bebé" },
+          { "@type": "OfferCatalog", "name": "Ropa de bebé y niños" },
+          { "@type": "OfferCatalog", "name": "Juguetes" },
+          { "@type": "OfferCatalog", "name": "Maternidad y lactancia" },
+          { "@type": "OfferCatalog", "name": "Higiene femenina" },
+          { "@type": "OfferCatalog", "name": "Pañales de adultos" },
+          { "@type": "OfferCatalog", "name": "Leches infantiles" }
+        ]
+      }
+    }
+    </script>
+
     <link rel="preload" id="webassembly" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -25,6 +145,27 @@
             <div class="progress"><span></span></div>
             <p>Cargando catálogo…</p>
         </div>
+
+        <!--
+            The same information as the app, as plain HTML, for visitors and crawlers that do not run JavaScript
+            (many AI assistants read pages this way). The app replaces it once it loads.
+        -->
+        <main class="static-info">
+            <h1>Pañalera Cariñitos · San Juan</h1>
+            <p>Pañalera en San Juan capital. Pañales de bebé y de adultos, toallitas húmedas, pañales de pileta, higiene y cuidado del bebé, accesorios, ropa, juguetes, maternidad y lactancia, higiene femenina y leches infantiles. Marcas como Huggies, Pampers, Babysec, Estrella, Duffy, Plenitud y Comodín.</p>
+            <h2>Dirección</h2>
+            <p>Catamarca 1200 Norte, Intertorre 3B-4A, planta baja, San Juan, Argentina. <a href="https://maps.google.com/?cid=8329313158417357285">Ver en Google Maps</a>.</p>
+            <h2>Horarios del local</h2>
+            <ul>
+                <li>Lunes a viernes: 11:00 a 12:30 y 18:00 a 20:00</li>
+                <li>Sábados: 11:00 a 12:30</li>
+                <li>Domingos: cerrado</li>
+            </ul>
+            <h2>Envíos y retiros</h2>
+            <p>Todos los días, incluso feriados, de 8:00 a 22:00. Envíos a domicilio y retiros en el local, con cita previa por WhatsApp.</p>
+            <h2>Contacto</h2>
+            <p>WhatsApp: <a href="https://wa.me/5492646790412">264 679-0412</a> · Instagram: <a href="https://www.instagram.com/panaleracarinitos1/">@panaleracarinitos1</a></p>
+        </main>
     </div>
 
     <div id="blazor-error-ui">

@@ -5,7 +5,7 @@
 @inject IJSRuntime JS
 
 @* The user interface is in Spanish (Argentina): the site is for the store's customers. *@
-<PageTitle>@Business.Name · Catálogo</PageTitle>
+<PageTitle>@Business.Name · Pañales y productos de bebé en San Juan</PageTitle>
 
 <div class="app">
     <header class="hero">
@@ -139,8 +139,40 @@
         <a class="social" href="@Business.WhatsAppLink()" target="_blank" rel="noopener"><Icon Name="whatsapp" /><span>@Business.WhatsAppDisplay</span></a>
         <a class="social" href="@Business.InstagramLink" target="_blank" rel="noopener"><Icon Name="instagram" /><span>@("@" + Business.Instagram)</span></a>
         <a class="social" href="@Business.MapsLink" target="_blank" rel="noopener"><Icon Name="map" /><span>Cómo llegar</span></a>
+        <button class="social" aria-haspopup="dialog" @onclick="OpenInfo"><Icon Name="clock" /><span>Horarios</span></button>
     </footer>
 </div>
+
+@if (showInfo)
+{
+    var today = BusinessInfo.StoreToday;
+    <div class="detail-backdrop" tabindex="-1" @ref="infoBackdrop" @onclick="CloseInfo" @onkeydown="OnInfoKeyDown">
+        <div class="info" role="dialog" aria-modal="true" aria-labelledby="info-title" @onclick:stopPropagation="true">
+            <button class="close" aria-label="Cerrar" @onclick="CloseInfo">×</button>
+            <h2 id="info-title"><Icon Name="clock" />Horarios del local</h2>
+            <dl class="hours">
+                @foreach (var line in Business.Hours)
+                {
+                    var isToday = line.DaysOfWeek.Contains(today);
+                    <div class="@(isToday ? "today" : "")">
+                        <dt>@line.Days @if (isToday) {<span class="today-tag">Hoy</span>}</dt>
+                        <dd>@line.Times</dd>
+                    </div>
+                }
+            </dl>
+            <div class="delivery">
+                <h3><Icon Name="truck" />Envíos y retiros</h3>
+                <p class="delivery-hours">@Business.DeliveryHours</p>
+                <p>@Business.DeliveryNote</p>
+            </div>
+            <p class="address"><Icon Name="map" />@Business.Address</p>
+            <div class="info-actions">
+                <a class="whatsapp-button" href="@Business.WhatsAppLink()" target="_blank" rel="noopener"><Icon Name="whatsapp" />Coordinar por WhatsApp</a>
+                <a class="maps-button" href="@Business.MapsLink" target="_blank" rel="noopener"><Icon Name="map" />Cómo llegar</a>
+            </div>
+        </div>
+    </div>
+}
 
 @if (selectedProduct is { } detail)
 {
@@ -197,6 +229,9 @@
     private Product? focusedProduct;
     private string? shownCategory;
     private ElementReference detailBackdrop;
+    private bool showInfo;
+    private bool focusInfo;
+    private ElementReference infoBackdrop;
 
     // The select boxes bind to "" for "all"; the state keeps null.
     private string BrandValue { get => selectedBrand ?? ""; set => selectedBrand = value.Length == 0 ? null : value; }
@@ -245,6 +280,12 @@
             // The search or a filter changed: the results start at the top.
             scrollToTop = false;
             await JS.InvokeVoidAsync("catalog.scrollListToTop");
+        }
+
+        if (focusInfo)
+        {
+            focusInfo = false;
+            await infoBackdrop.FocusAsync();
         }
 
         // Focus the detail when it opens so Escape closes it.
@@ -324,6 +365,21 @@
     }
 
     private void CloseDetail() => selectedProduct = null;
+
+    /// <summary>The store's opening hours, deliveries and address, opened from the footer.</summary>
+    private void OpenInfo()
+    {
+        showInfo = true;
+        focusInfo = true;
+    }
+
+    private void CloseInfo() => showInfo = false;
+
+    private void OnInfoKeyDown(KeyboardEventArgs e)
+    {
+        if (e.Key == "Escape")
+            CloseInfo();
+    }
 
     private void ToggleVariant(Variant variant) => selectedVariant = variant == selectedVariant ? null : variant;
 

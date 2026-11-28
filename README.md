@@ -9,7 +9,12 @@ question already written. The user interface is in **Spanish (Argentina)**; the 
   counts only offer what still gives results, so they narrow down together.
 - Clicking a card opens a detail view with a large photo and the product's sizes or presentations; choosing one adds it,
   with the store's product code, to the WhatsApp message.
-- Footer with WhatsApp, Instagram and directions (Google Maps).
+- Footer with WhatsApp, Instagram, directions (Google Maps) and the opening hours, deliveries and address.
+- Search-engine and AI friendly: `wwwroot/index.html` carries the store's schema.org structured data (JSON-LD `Store`:
+  address, coordinates, opening hours, delivery and pickup hours, contact and product categories), Open Graph tags for link
+  previews, and the same information as plain HTML for crawlers that do not run JavaScript. The store details live in two
+  places: the `Business` section of `wwwroot/appsettings.json` (what the app shows) and `index.html` (what crawlers read).
+  When the address or the hours change, update both.
 
 Built with .NET 10 and **Blazor WebAssembly**, published as static files to **GitHub Pages**.
 
