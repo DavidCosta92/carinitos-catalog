@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Catalog.Exporter/Catalog.Exporter.csproj" />
+    <Project Path="src/Catalog.Models/Catalog.Models.csproj" />
+    <Project Path="src/Catalog.Web/Catalog.Web.csproj" />
+  </Folder>
+</Solution>
