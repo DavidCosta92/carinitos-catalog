@@ -1,10 +1,10 @@
 {
-  "generatedOn": "28/11/2026",
+  "generatedOn": "02/12/2026",
   "categories": [
     {
       "id": "panal-bebe",
       "name": "Pañales de bebé",
-      "count": 17
+      "count": 18
     },
     {
       "id": "toallitas-humedas",
@@ -34,12 +34,12 @@
     {
       "id": "juguetes",
       "name": "Juguetes",
-      "count": 11
+      "count": 12
     },
     {
       "id": "maternidad",
       "name": "Maternidad",
-      "count": 5
+      "count": 6
     },
     {
       "id": "higiene-femenina",
@@ -54,6 +54,11 @@
     {
       "id": "alimentos",
       "name": "Alimentos",
+      "count": 1
+    },
+    {
+      "id": "otro",
+      "name": "Otros",
       "count": 1
     }
   ],
@@ -208,13 +213,13 @@
           "size": "M"
         },
         {
-          "label": "Talle G · x 48 un.",
-          "code": null,
+          "label": "Talle G",
+          "code": "21348",
           "size": "G"
         },
         {
-          "label": "Talle G",
-          "code": "21348",
+          "label": "Talle G · x 48 un.",
+          "code": null,
           "size": "G"
         },
         {
@@ -476,6 +481,16 @@
         "XXG",
         "XXXG"
       ]
+    },
+    {
+      "id": "pampers-babysan-gde-72",
+      "name": "Pampers Babysan Gde 72",
+      "categoryId": "panal-bebe",
+      "photo": null,
+      "variants": [],
+      "code": "80748916",
+      "brand": "Pampers",
+      "sizes": []
     },
     {
       "id": "pampers-babysan",
@@ -1675,6 +1690,16 @@
       "sizes": []
     },
     {
+      "id": "dino-juguete",
+      "name": "Dino Juguete",
+      "categoryId": "juguetes",
+      "photo": null,
+      "variants": [],
+      "code": null,
+      "brand": null,
+      "sizes": []
+    },
+    {
       "id": "muneca-tiny",
       "name": "Muñeca Tiny",
       "categoryId": "juguetes",
@@ -1820,6 +1845,22 @@
       "variants": [],
       "code": null,
       "brand": "Nursicare",
+      "sizes": []
+    },
+    {
+      "id": "protector-mamario-donna",
+      "name": "Protector Mamario Donna",
+      "categoryId": "maternidad",
+      "photo": null,
+      "variants": [
+        {
+          "label": "x 24",
+          "code": "341612",
+          "size": null
+        }
+      ],
+      "code": "341612",
+      "brand": null,
       "sizes": []
     },
     {
@@ -2150,6 +2191,16 @@
           "size": null
         }
       ],
+      "code": null,
+      "brand": null,
+      "sizes": []
+    },
+    {
+      "id": "pantalon-jogger",
+      "name": "Pantalon Jogger",
+      "categoryId": "otro",
+      "photo": null,
+      "variants": [],
       "code": null,
       "brand": null,
       "sizes": []
