@@ -6,7 +6,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <!-- Source folder of the desktop app. The exporter reuses its product classifier so the website's
-         categories match the app's. Override with: dotnet build -p:DesktopAppDir=<path>\ -->
+         categories match the app's, and its description rule so the website shows what WhatsApp gets. Override with: dotnet build -p:DesktopAppDir=<path>\ -->
     <DesktopAppDir Condition="'$(DesktopAppDir)' == ''">$(MSBuildThisFileDirectory)..\..\..\dotnet\panialera\</DesktopAppDir>
   </PropertyGroup>
 
@@ -21,10 +21,11 @@
 
   <ItemGroup>
     <Compile Include="$(DesktopAppDir)Services\ProductClassifier.cs" Link="Shared\ProductClassifier.cs" />
+    <Compile Include="$(DesktopAppDir)Services\ProductDescription.cs" Link="Shared\ProductDescription.cs" />
   </ItemGroup>
 
-  <Target Name="CheckDesktopApp" BeforeTargets="BeforeBuild" Condition="!Exists('$(DesktopAppDir)Services\ProductClassifier.cs')">
-    <Error Text="ProductClassifier.cs was not found in '$(DesktopAppDir)Services'. The exporter needs the desktop app's source code: pass its folder with -p:DesktopAppDir=&lt;path&gt;\ ." />
+  <Target Name="CheckDesktopApp" BeforeTargets="BeforeBuild" Condition="!Exists('$(DesktopAppDir)Services\ProductClassifier.cs') Or !Exists('$(DesktopAppDir)Services\ProductDescription.cs')">
+    <Error Text="ProductClassifier.cs or ProductDescription.cs was not found in '$(DesktopAppDir)Services'. The exporter needs the desktop app's source code: pass its folder with -p:DesktopAppDir=&lt;path&gt;\ ." />
   </Target>
 
 </Project>

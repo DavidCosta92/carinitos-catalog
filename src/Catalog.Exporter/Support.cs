@@ -27,7 +27,8 @@ internal static class ProductStore
             rows.Add(new ProductRow(
                 reader.GetInt32(0),
                 reader.GetString(1),
-                reader.IsDBNull(2) ? "" : reader.GetString(2),
+                // Without the distributor's packing data ("UxB: 3 | UxD: 1"): the desktop app's rule.
+                ProductDescription.Clean(reader.IsDBNull(2) ? null : reader.GetString(2)),
                 reader.IsDBNull(3) ? null : reader.GetString(3),
                 reader.IsDBNull(4) ? null : reader.GetString(4),
                 reader.IsDBNull(5) ? null : reader.GetString(5)));
